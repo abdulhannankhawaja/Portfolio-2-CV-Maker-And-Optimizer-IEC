@@ -21,6 +21,7 @@ import {
 import { SUPPORTED_TEMPLATES, type TemplateId } from '../core/config';
 import type { SessionState } from '../core/schemas';
 import { api } from '../lib/api';
+import { FilteredNoiseDisclosure } from './FilteredNoiseDisclosure';
 
 type ResultTab = 'preview' | 'diff' | 'cover-letter' | 'ats' | 'activity';
 
@@ -632,6 +633,8 @@ export function ResultsStudioView({
               </p>
             </div>
           </div>
+
+          <FilteredNoiseDisclosure items={session.jobProfile.filteredNoiseKeywords} />
         </div>
       )}
 

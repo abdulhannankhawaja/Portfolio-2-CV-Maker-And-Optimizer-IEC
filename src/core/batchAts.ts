@@ -309,6 +309,7 @@ export async function runBatchAtsScan(params: {
     costUsd: 0,
     variants: rankedVariants,
     keywordMatrix,
+    filteredNoiseKeywords: jobProfile.filteredNoiseKeywords,
   };
 }
 

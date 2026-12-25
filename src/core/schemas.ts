@@ -126,6 +126,22 @@ export const CandidateProfileSchema = z.object({
 });
 export type CandidateProfile = z.infer<typeof CandidateProfileSchema>;
 
+export const FilteredNoiseCategorySchema = z.enum([
+  'title-word',
+  'filler-adjective',
+  'vague-soft-skill',
+  'stop-word',
+  'company-context',
+  'duplicate-subtoken',
+]);
+export type FilteredNoiseCategory = z.infer<typeof FilteredNoiseCategorySchema>;
+
+export const FilteredNoiseKeywordSchema = z.object({
+  term: z.string(),
+  category: FilteredNoiseCategorySchema,
+});
+export type FilteredNoiseKeyword = z.infer<typeof FilteredNoiseKeywordSchema>;
+
 export const JobProfileSchema = z.object({
   title: z.string(),
   company: z.string().optional(),
@@ -136,6 +152,7 @@ export const JobProfileSchema = z.object({
   niceToHaveSkills: z.array(z.string()),
   responsibilities: z.array(z.string()),
   atsKeywords: z.array(z.string()),
+  filteredNoiseKeywords: z.array(FilteredNoiseKeywordSchema).default([]),
   educationRequirement: z.string().optional(),
   vagueRequirements: z.boolean().default(false),
   truncatedFromChars: z.number().optional(),
@@ -425,6 +442,7 @@ export const BatchScanRecordSchema = z.object({
   costUsd: z.number().default(0),
   variants: z.array(BatchVariantResultSchema),
   keywordMatrix: z.array(KeywordMatrixRowSchema),
+  filteredNoiseKeywords: z.array(FilteredNoiseKeywordSchema).default([]),
 });
 export type BatchScanRecord = z.infer<typeof BatchScanRecordSchema>;
 

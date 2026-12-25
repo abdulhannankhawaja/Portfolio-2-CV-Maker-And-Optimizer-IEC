@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import { buildBatchCsv } from '../core/batchAts';
 import type { BatchScanRecord, BatchVariantResult } from '../core/schemas';
+import { FilteredNoiseDisclosure } from './FilteredNoiseDisclosure';
 
 type SortKey = 'rank' | 'score' | 'keywords' | 'mustHave' | 'structure' | 'length' | 'dates';
 type MatrixFilter = 'all' | 'must-have' | 'nice-to-have' | 'missing-top';
@@ -575,6 +576,9 @@ export function BatchAtsResults({
           )}
         </div>
       </div>
+
+      {/* Collapsible Filtered Noise Words Disclosure */}
+      <FilteredNoiseDisclosure items={record.filteredNoiseKeywords} />
 
       {/* Variant Detail Slide-over Drawer */}
       {selectedVariant && (

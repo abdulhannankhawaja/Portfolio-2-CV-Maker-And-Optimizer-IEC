@@ -4,6 +4,7 @@ import type { CandidateProfile, FactItem, SessionState } from '../core/schemas';
 import { SUPPORTED_TEMPLATES, type TemplateId } from '../core/config';
 import { nextId } from '../core/parsing';
 import { api } from '../lib/api';
+import { FilteredNoiseDisclosure } from './FilteredNoiseDisclosure';
 
 // ---------- 1. Gap Analysis View (Path B) ----------
 export function GapAnalysisView({
@@ -132,6 +133,8 @@ export function GapAnalysisView({
           </ul>
         </div>
       </div>
+
+      <FilteredNoiseDisclosure items={session.jobProfile.filteredNoiseKeywords} />
 
       {/* Actions */}
       <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-5">
