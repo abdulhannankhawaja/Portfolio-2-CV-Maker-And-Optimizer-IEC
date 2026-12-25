@@ -1,0 +1,6 @@
+{
+  "name": "TruthCV — Multi-Agent AI CV Builder & Optimizer",
+  "description": "Offline-first multi-agent CV builder and optimizer with strict zero-fabrication fact verification, ATS scoring, PDF/DOCX export, guardrails, and benchmark evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
