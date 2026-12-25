@@ -20,6 +20,7 @@ export type FilteredNoiseCategory =
 export interface FilteredNoiseKeyword {
   term: string;
   category: FilteredNoiseCategory;
+  reason?: string;
 }
 
 export const NOISE_CATEGORY_ORDER: readonly FilteredNoiseCategory[] = [
@@ -39,6 +40,27 @@ export const NOISE_CATEGORY_LABELS: Record<FilteredNoiseCategory, string> = {
   'company-context': 'Company & context',
   'duplicate-subtoken': 'Duplicate sub-tokens',
 };
+
+const DEFAULT_CATEGORY_REASONS: Record<FilteredNoiseCategory, string> = {
+  'title-word': 'Generic role title or seniority term excluded to prevent inflating ATS scores.',
+  'filler-adjective': 'Subjective filler adjective rather than a verifiable hard skill or credential.',
+  'vague-soft-skill': 'Vague soft-skill phrase excluded from ATS targets to eliminate keyword noise.',
+  'stop-word': 'Common job-posting boilerplate or non-skill term that adds no hiring signal.',
+  'company-context': 'Employer or posting context token excluded from candidate skill matching.',
+  'duplicate-subtoken': 'Partial word already represented by a kept multi-word skill.',
+};
+
+/**
+ * Returns a human-readable explanation of why a noise term was filtered.
+ * Prefers the contextual per-term reason when present and falls back cleanly
+ * to the category explanation for legacy saved records.
+ */
+export function getNoiseFilterReason(entry: FilteredNoiseKeyword): string {
+  if (entry.reason && entry.reason.trim().length > 0) {
+    return entry.reason;
+  }
+  return DEFAULT_CATEGORY_REASONS[entry.category];
+}
 
 /**
  * Grammar glue words skipped silently so visible noise disclosures stay crisp
@@ -259,27 +281,33 @@ export function filterAtsKeywords(input: FilterAtsKeywordsInput): FilterAtsKeywo
   const { rawText, extractedSkills, roleTitle, company, maxExtraKeywords = 6 } = input;
   const lowerText = rawText.toLowerCase();
 
-  // Track filtered noise deduplicated by lowercase term with frequency & category
-  const noiseMap = new Map<string, { term: string; category: FilteredNoiseCategory; count: number }>();
+  // Track filtered noise deduplicated by lowercase term with frequency, category, and contextual reason
+  const noiseMap = new Map<string, { term: string; category: FilteredNoiseCategory; count: number; reason?: string }>();
   const phraseCoveredWords = new Set<string>();
 
-  function recordNoise(displayTerm: string, category: FilteredNoiseCategory, weight = 1) {
+  function recordNoise(displayTerm: string, category: FilteredNoiseCategory, weight = 1, reason?: string) {
     const clean = displayTerm.trim().replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9+#./-]+$/g, '');
     const key = clean.toLowerCase();
     if (!key || key.length < 2) return;
     const existing = noiseMap.get(key);
     if (existing) {
       existing.count += weight;
+      if (!existing.reason && reason) existing.reason = reason;
       return;
     }
-    noiseMap.set(key, { term: clean, category, count: weight });
+    noiseMap.set(key, { term: clean, category, count: weight, reason });
   }
 
   // 1. Exclude vague soft skills from extracted taxonomy skills (ATS targets only)
   const keptSkills: string[] = [];
   for (const skill of extractedSkills) {
     if (isVagueSoftSkill(skill)) {
-      recordNoise(skill.toLowerCase(), 'vague-soft-skill', 5);
+      recordNoise(
+        skill.toLowerCase(),
+        'vague-soft-skill',
+        5,
+        `"${skill}" is a vague soft skill excluded from ATS keyword targets to reduce noise.`
+      );
       for (const p of skill.toLowerCase().split(/[\s\-]+/)) {
         if (p) phraseCoveredWords.add(p);
       }
@@ -291,7 +319,12 @@ export function filterAtsKeywords(input: FilterAtsKeywordsInput): FilterAtsKeywo
   // 2. Detect multi-word vague soft-skill phrases in raw JD prose
   for (const phrase of VAGUE_SOFT_SKILL_PHRASES) {
     if (containsPhrase(lowerText, phrase)) {
-      recordNoise(phrase, 'vague-soft-skill', 4);
+      recordNoise(
+        phrase,
+        'vague-soft-skill',
+        4,
+        `Vague soft-skill phrase "${phrase}" is subjective and excluded from ATS scoring.`
+      );
       for (const p of phrase.split(/[\s\-]+/)) {
         if (p) phraseCoveredWords.add(p);
       }
@@ -313,16 +346,16 @@ export function filterAtsKeywords(input: FilterAtsKeywordsInput): FilterAtsKeywo
     }
   }
 
-  // 4. Build sub-token set from kept multi-word skills so "REST" (from "REST APIs")
-  // or "GitHub" (from "GitHub Actions") are flagged as duplicate sub-tokens.
-  const knownTokenParts = new Set<string>();
+  // 4. Build sub-token map from kept multi-word skills so "REST" (from "REST APIs")
+  // or "GitHub" (from "GitHub Actions") explain the exact parent skill they duplicate.
+  const knownTokenParents = new Map<string, string>();
   for (const s of keptSkills) {
     const parts = s.match(/[A-Za-z0-9/+\-.]+/g) || [];
     if (parts.length > 1) {
       for (const part of parts) {
         const partLow = normalizeToken(part);
-        if (partLow && !keptLower.has(partLow)) {
-          knownTokenParts.add(partLow);
+        if (partLow && !keptLower.has(partLow) && !knownTokenParents.has(partLow)) {
+          knownTokenParents.set(partLow, s);
         }
       }
     }
@@ -352,33 +385,72 @@ export function filterAtsKeywords(input: FilterAtsKeywordsInput): FilterAtsKeywo
 
     // Order of precedence for clean, intuitive categorization:
     if (VAGUE_SOFT_SKILL_TERMS.has(low)) {
-      recordNoise(low, 'vague-soft-skill');
+      recordNoise(
+        low,
+        'vague-soft-skill',
+        1,
+        `Vague soft skill "${low}" is excluded from ATS targets so scores reflect concrete skills.`
+      );
       continue;
     }
     if (FILLER_ADJECTIVES.has(low)) {
-      recordNoise(low, 'filler-adjective');
+      recordNoise(
+        low,
+        'filler-adjective',
+        1,
+        `Filler adjective "${low}" describes tone or style rather than a verifiable requirement.`
+      );
       continue;
     }
     if (GENERIC_TITLE_WORDS.has(low)) {
-      recordNoise(low, 'title-word');
+      recordNoise(
+        low,
+        'title-word',
+        1,
+        `Generic job title or seniority word "${low}" excluded from skill matching.`
+      );
       continue;
     }
     if (companyWords.has(low) && !BOILERPLATE_STOP_WORDS.has(low)) {
-      recordNoise(cleanRaw.length <= 24 ? cleanRaw : low, 'company-context', 2);
+      const label = cleanRaw.length <= 24 ? cleanRaw : low;
+      recordNoise(
+        label,
+        'company-context',
+        2,
+        company
+          ? `Employer name token from "${company}" excluded from ATS keyword matching.`
+          : `Job-posting context token excluded from ATS keyword matching.`
+      );
       continue;
     }
     if (titleWords.has(low) && !BOILERPLATE_STOP_WORDS.has(low)) {
-      recordNoise(low, 'title-word');
+      recordNoise(
+        low,
+        'title-word',
+        1,
+        `Word from the role title "${roleTitle}" excluded so it doesn't dilute skill coverage.`
+      );
       continue;
     }
-    if (knownTokenParts.has(low)) {
+    const parentSkill = knownTokenParents.get(low);
+    if (parentSkill) {
       if (!BOILERPLATE_STOP_WORDS.has(low)) {
-        recordNoise(cleanRaw, 'duplicate-subtoken');
+        recordNoise(
+          cleanRaw,
+          'duplicate-subtoken',
+          1,
+          `Already covered by kept multi-word skill "${parentSkill}" to avoid double-counting.`
+        );
       }
       continue;
     }
     if (BOILERPLATE_STOP_WORDS.has(low)) {
-      recordNoise(low, 'stop-word');
+      recordNoise(
+        low,
+        'stop-word',
+        1,
+        `Common job-description boilerplate term "${low}" excluded for sharper signal.`
+      );
       continue;
     }
 
@@ -403,7 +475,7 @@ export function filterAtsKeywords(input: FilterAtsKeywordsInput): FilterAtsKeywo
 
   // Build ordered, capped filtered noise list (most frequent per category first)
   const MAX_PER_CATEGORY = 14;
-  const grouped = new Map<FilteredNoiseCategory, Array<{ term: string; category: FilteredNoiseCategory; count: number }>>();
+  const grouped = new Map<FilteredNoiseCategory, Array<{ term: string; category: FilteredNoiseCategory; count: number; reason?: string }>>();
   for (const cat of NOISE_CATEGORY_ORDER) grouped.set(cat, []);
   for (const entry of noiseMap.values()) {
     grouped.get(entry.category)!.push(entry);
@@ -414,7 +486,11 @@ export function filterAtsKeywords(input: FilterAtsKeywordsInput): FilterAtsKeywo
     const entries = grouped.get(cat)!;
     entries.sort((a, b) => b.count - a.count || a.term.localeCompare(b.term));
     for (const item of entries.slice(0, MAX_PER_CATEGORY)) {
-      filteredNoise.push({ term: item.term, category: item.category });
+      filteredNoise.push({
+        term: item.term,
+        category: item.category,
+        reason: item.reason,
+      });
     }
   }
 

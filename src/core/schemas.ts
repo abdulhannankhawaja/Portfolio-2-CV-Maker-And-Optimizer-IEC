@@ -139,6 +139,7 @@ export type FilteredNoiseCategory = z.infer<typeof FilteredNoiseCategorySchema>;
 export const FilteredNoiseKeywordSchema = z.object({
   term: z.string(),
   category: FilteredNoiseCategorySchema,
+  reason: z.string().optional(),
 });
 export type FilteredNoiseKeyword = z.infer<typeof FilteredNoiseKeywordSchema>;
 

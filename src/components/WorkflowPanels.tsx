@@ -143,7 +143,7 @@ export function GapAnalysisView({
             ? `${session.interviewPlan.length} targeted question(s) queued only for plausible unmentioned gaps.`
             : 'All requirements checked — proceed straight to Profile Review.'}
         </p>
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-3">
           <button
             type="button"
             onClick={onSkipToReview}

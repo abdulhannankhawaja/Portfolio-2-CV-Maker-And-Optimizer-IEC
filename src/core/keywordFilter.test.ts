@@ -10,7 +10,7 @@
  */
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { filterAtsKeywords } from './keywordFilter';
+import { filterAtsKeywords, getNoiseFilterReason } from './keywordFilter';
 import { runJobAnalyzer } from './agents/jobAnalyzer';
 import { runAtsScorer } from './agents/atsScorer';
 import { extractSkillsFromText, parseCvText } from './parsing';
@@ -326,4 +326,44 @@ test('Batch ATS scan persists filteredNoiseKeywords and Zod defaults handle lega
   const { filteredNoiseKeywords: _omitJob, ...legacyJobShape } = jobProfile;
   const parsedLegacyJob = JobProfileSchema.parse(legacyJobShape);
   assert.deepEqual(parsedLegacyJob.filteredNoiseKeywords, []);
+});
+
+test('getNoiseFilterReason returns contextual explanations and falls back cleanly for legacy items', () => {
+  const result = filterAtsKeywords({
+    rawText: NOISY_JD,
+    extractedSkills: extractSkillsFromText(NOISY_JD),
+    roleTitle: 'Senior Backend Engineer',
+    company: 'AcmeFlow Labs',
+  });
+
+  const restEntry = result.filteredNoise.find((n) => n.term.toLowerCase() === 'rest');
+  assert.ok(restEntry, 'Expected REST duplicate sub-token');
+  assert.match(getNoiseFilterReason(restEntry), /REST APIs/);
+
+  const githubEntry = result.filteredNoise.find((n) => n.term.toLowerCase() === 'github');
+  assert.ok(githubEntry, 'Expected GitHub duplicate sub-token');
+  assert.match(getNoiseFilterReason(githubEntry), /GitHub Actions/);
+
+  const companyEntry = result.filteredNoise.find((n) => n.term.toLowerCase() === 'acmeflow');
+  assert.ok(companyEntry, 'Expected AcmeFlow company context token');
+  assert.match(getNoiseFilterReason(companyEntry), /AcmeFlow Labs/);
+
+  for (const entry of result.filteredNoise) {
+    const reason = getNoiseFilterReason(entry);
+    assert.ok(reason.length >= 15, `Expected non-trivial reason for "${entry.term}"`);
+  }
+
+  // Legacy entries saved without a stored reason string must still return category guidance
+  const legacyCategories = [
+    'title-word',
+    'filler-adjective',
+    'vague-soft-skill',
+    'stop-word',
+    'company-context',
+    'duplicate-subtoken',
+  ] as const;
+  for (const category of legacyCategories) {
+    const fallback = getNoiseFilterReason({ term: 'sample', category });
+    assert.ok(fallback.length >= 20, `Expected fallback reason for category "${category}"`);
+  }
 });
