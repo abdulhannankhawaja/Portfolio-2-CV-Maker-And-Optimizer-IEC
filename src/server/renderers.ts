@@ -391,50 +391,262 @@ export async function renderCvToDocx(draft: CVDraft): Promise<Buffer> {
 }
 
 /**
- * Generates a PDF version of the Fact-Checked Cover Letter.
+ * Generates an ATS-safe, selectable PDF version of the Fact-Checked Cover Letter
+ * matching the selected CV template typography and supporting multi-page pagination.
  */
-export async function renderCoverLetterToPdf(letter: CoverLetterDraft): Promise<Buffer> {
+export async function renderCoverLetterToPdf(
+  letter: CoverLetterDraft,
+  draft?: Pick<CVDraft, 'templateId' | 'fullName' | 'headline' | 'contactLine'>
+): Promise<Buffer> {
   const pdfDoc = await PDFDocument.create();
   pdfDoc.setTitle(letter.subject);
-  const bodyFont = await pdfDoc.embedFont(StandardFonts.Helvetica);
-  const boldFont = await pdfDoc.embedFont(StandardFonts.HelveticaBold);
-  const page = pdfDoc.addPage([612, 792]);
-  const MARGIN_X = 56;
-  const MAX_W = 612 - MARGIN_X * 2;
-  let y = 736;
+  pdfDoc.setCreator('TruthCV Multi-Agent Builder');
 
-  page.drawText(sanitizePdfText(letter.subject), {
-    x: MARGIN_X,
-    y,
-    size: 13,
-    font: boldFont,
-    color: PDF_COLORS.ink,
-  });
-  y -= 28;
-  page.drawText(sanitizePdfText(letter.greeting), {
-    x: MARGIN_X,
-    y,
-    size: 10.5,
-    font: boldFont,
-    color: PDF_COLORS.body,
-  });
-  y -= 22;
+  const isClassic = draft?.templateId === 'executive-classic';
+  const isCompact = draft?.templateId === 'technical-compact';
 
-  for (const para of letter.paragraphs) {
-    const lines = wrapText(para, bodyFont, 10.5, MAX_W);
-    for (const line of lines) {
-      if (y < 60) break;
-      page.drawText(line, { x: MARGIN_X, y, size: 10.5, font: bodyFont, color: PDF_COLORS.body });
-      y -= 15.5;
+  const bodyFont = await pdfDoc.embedFont(
+    isClassic ? StandardFonts.TimesRoman : StandardFonts.Helvetica
+  );
+  const boldFont = await pdfDoc.embedFont(
+    isClassic ? StandardFonts.TimesRomanBold : StandardFonts.HelveticaBold
+  );
+
+  const PAGE_W = 612;
+  const PAGE_H = 792;
+  const MARGIN_X = isCompact ? 48 : 56;
+  const MARGIN_TOP = isCompact ? 48 : 56;
+  const MARGIN_BOTTOM = 52;
+  const MAX_W = PAGE_W - MARGIN_X * 2;
+  const bodySize = isCompact ? 10 : 10.5;
+  const lineH = isCompact ? 14.5 : 15.5;
+
+  let page: PDFPage = pdfDoc.addPage([PAGE_W, PAGE_H]);
+  let y = PAGE_H - MARGIN_TOP;
+
+  const ensureSpace = (needed: number) => {
+    if (y - needed < MARGIN_BOTTOM) {
+      page = pdfDoc.addPage([PAGE_W, PAGE_H]);
+      y = PAGE_H - MARGIN_TOP;
     }
-    y -= 12;
+  };
+
+  const drawWrapped = (
+    text: string,
+    opts?: { font?: PDFFont; size?: number; color?: typeof PDF_COLORS.body; gapAfter?: number; lh?: number }
+  ) => {
+    const f = opts?.font || bodyFont;
+    const sz = opts?.size || bodySize;
+    const c = opts?.color || PDF_COLORS.body;
+    const lh = opts?.lh || lineH;
+    const lines = wrapText(text, f, sz, MAX_W);
+    for (const line of lines) {
+      ensureSpace(lh + 2);
+      page.drawText(line, { x: MARGIN_X, y, size: sz, font: f, color: c });
+      y -= lh;
+    }
+    if (opts?.gapAfter) y -= opts.gapAfter;
+  };
+
+  // Optional candidate header matching the CV template
+  if (draft?.fullName) {
+    const nameSize = isClassic ? 20 : 18;
+    page.drawText(sanitizePdfText(draft.fullName), {
+      x: MARGIN_X,
+      y,
+      size: nameSize,
+      font: boldFont,
+      color: PDF_COLORS.ink,
+    });
+    y -= nameSize + 2;
+
+    if (draft.headline) {
+      drawWrapped(draft.headline, { font: boldFont, size: 10.5, color: PDF_COLORS.accent, gapAfter: 2, lh: 14 });
+    }
+    if (draft.contactLine) {
+      drawWrapped(draft.contactLine, { size: 9, color: PDF_COLORS.muted, gapAfter: 6, lh: 13 });
+    }
+    page.drawLine({
+      start: { x: MARGIN_X, y },
+      end: { x: PAGE_W - MARGIN_X, y },
+      thickness: 1.25,
+      color: isClassic ? PDF_COLORS.ink : PDF_COLORS.accent,
+    });
+    y -= 24;
   }
 
-  y -= 8;
-  for (const line of letter.signOff.split('\n')) {
-    page.drawText(sanitizePdfText(line), { x: MARGIN_X, y, size: 10.5, font: bodyFont, color: PDF_COLORS.ink });
-    y -= 15;
+  // Subject
+  drawWrapped(letter.subject, {
+    font: boldFont,
+    size: 12,
+    color: PDF_COLORS.ink,
+    gapAfter: 14,
+    lh: 16.5,
+  });
+
+  // Greeting
+  drawWrapped(letter.greeting, {
+    font: boldFont,
+    size: bodySize,
+    color: PDF_COLORS.body,
+    gapAfter: 10,
+  });
+
+  // Body paragraphs
+  for (const para of letter.paragraphs) {
+    drawWrapped(para, { gapAfter: 10 });
+  }
+
+  // Sign-off (keep lines together if near page break)
+  const signOffLines = letter.signOff.split('\n').filter(Boolean);
+  ensureSpace(signOffLines.length * lineH + 10);
+  y -= 6;
+  for (let i = 0; i < signOffLines.length; i += 1) {
+    page.drawText(sanitizePdfText(signOffLines[i]), {
+      x: MARGIN_X,
+      y,
+      size: bodySize,
+      font: i === 1 ? boldFont : bodyFont,
+      color: PDF_COLORS.ink,
+    });
+    y -= lineH;
   }
 
   return Buffer.from(await pdfDoc.save());
 }
+
+/**
+ * Generates an editable, ATS-safe single-column DOCX version of the Fact-Checked Cover Letter
+ * matching the selected CV template typography.
+ */
+export async function renderCoverLetterToDocx(
+  letter: CoverLetterDraft,
+  draft?: Pick<CVDraft, 'templateId' | 'fullName' | 'headline' | 'contactLine'>
+): Promise<Buffer> {
+  const isClassic = draft?.templateId === 'executive-classic';
+  const fontFamily = isClassic ? 'Times New Roman' : 'Calibri';
+  const children: Paragraph[] = [];
+
+  if (draft?.fullName) {
+    children.push(
+      new Paragraph({
+        alignment: AlignmentType.LEFT,
+        spacing: { after: 40 },
+        children: [
+          new TextRun({ text: draft.fullName, bold: true, font: fontFamily, size: 36, color: HEX_COLORS.ink }),
+        ],
+      })
+    );
+    if (draft.headline) {
+      children.push(
+        new Paragraph({
+          spacing: { after: 40 },
+          children: [
+            new TextRun({ text: draft.headline, bold: true, font: fontFamily, size: 22, color: HEX_COLORS.accent }),
+          ],
+        })
+      );
+    }
+    if (draft.contactLine) {
+      children.push(
+        new Paragraph({
+          spacing: { after: 220 },
+          border: {
+            bottom: {
+              color: isClassic ? HEX_COLORS.ink : HEX_COLORS.accent,
+              size: 12,
+              space: 6,
+              style: BorderStyle.SINGLE,
+            },
+          },
+          children: [
+            new TextRun({ text: draft.contactLine, font: fontFamily, size: 18, color: HEX_COLORS.muted }),
+          ],
+        })
+      );
+    }
+  }
+
+  children.push(
+    new Paragraph({
+      spacing: { before: draft?.fullName ? 120 : 0, after: 220 },
+      children: [
+        new TextRun({ text: letter.subject, bold: true, font: fontFamily, size: 24, color: HEX_COLORS.ink }),
+      ],
+    })
+  );
+
+  children.push(
+    new Paragraph({
+      spacing: { after: 180 },
+      children: [
+        new TextRun({ text: letter.greeting, bold: true, font: fontFamily, size: 21, color: HEX_COLORS.body }),
+      ],
+    })
+  );
+
+  for (const para of letter.paragraphs) {
+    children.push(
+      new Paragraph({
+        spacing: { after: 180, line: 276 },
+        children: [
+          new TextRun({ text: para, font: fontFamily, size: 21, color: HEX_COLORS.body }),
+        ],
+      })
+    );
+  }
+
+  const signOffLines = letter.signOff.split('\n').filter(Boolean);
+  signOffLines.forEach((line, idx) => {
+    children.push(
+      new Paragraph({
+        spacing: { before: idx === 0 ? 120 : 0, after: 40 },
+        children: [
+          new TextRun({
+            text: line,
+            bold: idx === 1,
+            font: fontFamily,
+            size: 21,
+            color: HEX_COLORS.ink,
+          }),
+        ],
+      })
+    );
+  });
+
+  const doc = new Document({
+    sections: [
+      {
+        properties: {
+          page: {
+            margin: { top: 864, right: 864, bottom: 864, left: 864 },
+          },
+        },
+        children,
+      },
+    ],
+  });
+
+  return Packer.toBuffer(doc);
+}
+
+/**
+ * Generates a UTF-8 plain text export of the Fact-Checked Cover Letter.
+ */
+export function renderCoverLetterToTxt(letter: CoverLetterDraft): Buffer {
+  const text = (letter.plainText || '')
+    .trim()
+    .replace(/\r?\n/g, '\n');
+  return Buffer.from(`${text}\n`, 'utf-8');
+}
+
+/**
+ * Generates a UTF-8 plain text export of the verified CVDraft.
+ */
+export function renderCvToTxt(draft: CVDraft): Buffer {
+  const text = (draft.plainText || '')
+    .trim()
+    .replace(/\r?\n/g, '\n');
+  return Buffer.from(`${text}\n`, 'utf-8');
+}
+

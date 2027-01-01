@@ -124,7 +124,7 @@ export const OPENAPI_SPEC = {
     '/sessions/{id}/export/{format}': {
       get: {
         summary: 'Download verified CV as ATS-safe PDF or editable DOCX (or Cover Letter PDF)',
-        description: 'format = pdf | docx | cover-letter-pdf. Rendered identically from verified CVDraft JSON.',
+        description: 'format = pdf | docx | txt | cover-letter-pdf | cover-letter-docx | cover-letter-txt. Rendered identically from verified CVDraft / CoverLetterDraft JSON.',
         responses: {
           '200': { description: 'Binary PDF or DOCX attachment.' },
           '404': { description: 'Session not found.' },

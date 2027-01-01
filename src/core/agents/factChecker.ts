@@ -39,7 +39,7 @@ function tokenize(text: string): string[] {
     .filter((w) => w.length >= 3 && !VERB_STOP.has(w));
 }
 
-function buildSourceCorpus(profile: CandidateProfile): {
+export function buildSourceCorpus(profile: CandidateProfile): {
   fullTextLower: string;
   factTokens: Map<string, Set<string>>;
   sourceSkillsLower: Set<string>;

@@ -150,28 +150,28 @@ export function FilteredNoiseDisclosure({
   }, [rendered, visible]);
 
   return (
-    <div className="rounded-xl border border-slate-200 bg-white">
+    <div className="rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
       <button
         type="button"
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => setOpen((prev) => !prev)}
-        className="flex w-full items-center justify-between gap-3 rounded-xl px-5 py-3 text-left text-xs transition-colors hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:ring-inset"
+        className="flex w-full items-center justify-between gap-3 rounded-xl px-5 py-3 text-left text-xs transition-colors hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:ring-inset dark:hover:bg-slate-800/70 dark:focus-visible:ring-indigo-400"
       >
-        <span className="inline-flex min-w-0 items-center gap-2 font-medium text-slate-700">
+        <span className="inline-flex min-w-0 items-center gap-2 font-medium text-slate-700 dark:text-slate-200">
           {open ? (
-            <ChevronDown className="h-3.5 w-3.5 shrink-0 text-slate-400" aria-hidden="true" />
+            <ChevronDown className="h-3.5 w-3.5 shrink-0 text-slate-400 dark:text-slate-500" aria-hidden="true" />
           ) : (
-            <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-400" aria-hidden="true" />
+            <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-400 dark:text-slate-500" aria-hidden="true" />
           )}
           <span className="truncate">
             Filtered noise words{' '}
-            <span className="font-mono font-normal tabular-nums text-slate-500">
+            <span className="font-mono font-normal tabular-nums text-slate-500 dark:text-slate-400">
               ({safeItems.length})
             </span>
           </span>
         </span>
-        <span className="shrink-0 text-[11px] text-slate-500">
+        <span className="shrink-0 text-[11px] text-slate-500 dark:text-slate-400">
           {open ? 'Hide list' : 'Auto-removed'}
         </span>
       </button>
@@ -179,15 +179,15 @@ export function FilteredNoiseDisclosure({
       {open && (
         <div
           id={panelId}
-          className="border-t border-slate-100 px-5 py-3.5 text-xs"
+          className="border-t border-slate-100 px-5 py-3.5 text-xs dark:border-slate-800"
         >
           {grouped.length === 0 ? (
-            <p className="text-slate-500">
+            <p className="text-slate-500 dark:text-slate-400">
               No boilerplate or filler terms filtered.
             </p>
           ) : (
             <div className="space-y-2.5">
-              <p className="text-[11px] text-slate-500">
+              <p className="text-[11px] text-slate-500 dark:text-slate-400">
                 Hover or focus any term to see why it was filtered automatically.
               </p>
               {grouped.map((group) => (
@@ -195,13 +195,13 @@ export function FilteredNoiseDisclosure({
                   key={group.category}
                   className="grid gap-1 sm:grid-cols-[190px_1fr] sm:items-baseline sm:gap-3"
                 >
-                  <div className="font-medium text-slate-700 whitespace-nowrap">
+                  <div className="font-medium text-slate-700 whitespace-nowrap dark:text-slate-200">
                     {group.label}{' '}
-                    <span className="font-mono font-normal tabular-nums text-slate-400">
+                    <span className="font-mono font-normal tabular-nums text-slate-400 dark:text-slate-500">
                       ({group.entries.length})
                     </span>
                   </div>
-                  <p className="leading-relaxed text-slate-600 break-words">
+                  <p className="leading-relaxed text-slate-600 break-words dark:text-slate-300">
                     {group.entries.map((entry, idx) => {
                       const key = `${group.category}-${entry.term}`;
                       const isCurrent = active?.key === key;
@@ -225,14 +225,14 @@ export function FilteredNoiseDisclosure({
                               }}
                               className={`inline cursor-help rounded-sm text-left underline decoration-dotted underline-offset-[3px] transition-colors duration-150 focus:outline-none focus-visible:ring-1 focus-visible:ring-indigo-500 ${
                                 isCurrent
-                                  ? 'text-indigo-700 decoration-indigo-400'
-                                  : 'text-slate-600 decoration-slate-300 hover:text-indigo-700 hover:decoration-indigo-400'
+                                  ? 'text-indigo-700 decoration-indigo-400 dark:text-indigo-300 dark:decoration-indigo-400'
+                                  : 'text-slate-600 decoration-slate-300 hover:text-indigo-700 hover:decoration-indigo-400 dark:text-slate-300 dark:decoration-slate-600 dark:hover:text-indigo-300 dark:hover:decoration-indigo-400'
                               }`}
                             >
                               {entry.term}
                             </button>
                             {!isLast && (
-                              <span className="mx-1.5 select-none text-slate-300" aria-hidden="true">
+                              <span className="mx-1.5 select-none text-slate-300 dark:text-slate-600" aria-hidden="true">
                                 ·
                               </span>
                             )}
@@ -254,23 +254,23 @@ export function FilteredNoiseDisclosure({
           ref={tooltipRef}
           id={tooltipId}
           role="tooltip"
-          className={`pointer-events-none fixed z-50 w-64 max-w-[calc(100vw-24px)] rounded-lg bg-slate-900 px-3 py-2 text-white shadow-lg ring-1 ring-slate-900/10 transition-[opacity,transform] duration-150 ease-out ${
+          className={`pointer-events-none fixed z-50 w-64 max-w-[calc(100vw-24px)] rounded-lg bg-slate-900 px-3 py-2 text-white shadow-lg ring-1 ring-slate-900/10 transition-[opacity,transform] duration-150 ease-out dark:bg-slate-800 dark:text-slate-100 dark:ring-slate-700 ${
             visible ? 'translate-y-0 opacity-100' : 'translate-y-1 opacity-0'
           }`}
         >
           <div className="flex items-baseline justify-between gap-2 text-[11px]">
-            <span className="truncate font-semibold text-white">{rendered.entry.term}</span>
+            <span className="truncate font-semibold text-white dark:text-slate-100">{rendered.entry.term}</span>
             <span className="shrink-0 font-medium text-indigo-300">
               {NOISE_CATEGORY_LABELS[rendered.entry.category]}
             </span>
           </div>
-          <p className="mt-1 text-[11px] leading-snug text-slate-200">
+          <p className="mt-1 text-[11px] leading-snug text-slate-200 dark:text-slate-300">
             {getNoiseFilterReason(rendered.entry)}
           </p>
           <span
             ref={arrowRef}
             aria-hidden="true"
-            className="absolute h-2 w-2 rotate-45 bg-slate-900"
+            className="absolute h-2 w-2 rotate-45 bg-slate-900 dark:bg-slate-800"
           />
         </div>
       )}

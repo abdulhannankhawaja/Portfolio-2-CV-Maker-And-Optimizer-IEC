@@ -3,6 +3,7 @@
  * Stores optional Bearer JWT strictly in JS memory (never localStorage/sessionStorage).
  */
 import type {
+  ApplicationStage,
   BatchScanRecord,
   BatchVariantInput,
   CandidateProfile,
@@ -11,6 +12,8 @@ import type {
   WorkflowPath,
 } from '../core/schemas';
 import type { TemplateId } from '../core/config';
+import type { DraftEditPatch, RejectedClaimDetail } from '../core/draftEditor';
+import type { CoverLetterEditPatch } from '../core/coverLetterEditor';
 import type { EvaluationSuiteResult } from '../core/evaluator';
 
 export interface AuthUser {
@@ -28,6 +31,10 @@ export interface SessionSummary {
   candidateName: string;
   atsBefore?: number;
   atsAfter?: number;
+  fitLevel?: 'strong' | 'moderate' | 'partial' | 'weak';
+  applicationStage?: ApplicationStage;
+  applicationNote?: string;
+  appliedDate?: string;
   templateId: TemplateId;
   updatedAt: string;
 }
@@ -97,10 +104,12 @@ export function getAuthToken(): string | null {
 export class ApiError extends Error {
   status: number;
   code: string;
-  constructor(status: number, code: string, message: string) {
+  rejectedClaims?: RejectedClaimDetail[];
+  constructor(status: number, code: string, message: string, rejectedClaims?: RejectedClaimDetail[]) {
     super(message);
     this.status = status;
     this.code = code;
+    this.rejectedClaims = rejectedClaims;
   }
 }
 
@@ -116,7 +125,12 @@ async function apiFetch<T>(path: string, init?: RequestInit): Promise<T> {
   if (res.status === 204) return undefined as T;
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
-    throw new ApiError(res.status, data.error || 'ERROR', data.message || `Request failed (${res.status}).`);
+    throw new ApiError(
+      res.status,
+      data.error || 'ERROR',
+      data.message || `Request failed (${res.status}).`,
+      Array.isArray(data.rejectedClaims) ? data.rejectedClaims : undefined
+    );
   }
   return data as T;
 }
@@ -159,6 +173,19 @@ export const api = {
   deleteSession: (id: string) =>
     apiFetch<void>(`/api/sessions/${encodeURIComponent(id)}`, { method: 'DELETE' }),
 
+  updateSessionTracking: (
+    id: string,
+    payload: {
+      applicationStage?: ApplicationStage;
+      applicationNote?: string;
+      appliedDate?: string;
+    }
+  ) =>
+    apiFetch<SessionSummary>(`/api/sessions/${encodeURIComponent(id)}/tracking`, {
+      method: 'PATCH',
+      body: JSON.stringify(payload),
+    }),
+
   submitAnswer: (id: string, answer: string, forceDontHave = false) =>
     apiFetch<SessionState>(`/api/sessions/${encodeURIComponent(id)}/answer`, {
       method: 'POST',
@@ -187,6 +214,33 @@ export const api = {
     apiFetch<SessionState & { geminiNotice?: string }>(`/api/sessions/${encodeURIComponent(id)}/generate`, {
       method: 'POST',
       body: JSON.stringify(options || {}),
+    }),
+
+  updateDraft: (id: string, patch: DraftEditPatch) =>
+    apiFetch<{
+      session: SessionState;
+      atsBeforeEdit: number;
+      atsAfterEdit: number;
+      atsDelta: number;
+      summaryOfChange: string;
+    }>(`/api/sessions/${encodeURIComponent(id)}/draft`, {
+      method: 'PATCH',
+      body: JSON.stringify(patch),
+    }),
+
+  generateCoverLetter: (id: string) =>
+    apiFetch<SessionState>(`/api/sessions/${encodeURIComponent(id)}/cover-letter`, {
+      method: 'POST',
+    }),
+
+  updateCoverLetter: (id: string, patch: CoverLetterEditPatch) =>
+    apiFetch<{
+      session: SessionState;
+      wordCount: number;
+      verifiedSentences: number;
+    }>(`/api/sessions/${encodeURIComponent(id)}/cover-letter`, {
+      method: 'PATCH',
+      body: JSON.stringify(patch),
     }),
 
   parseFile: (fileName: string, fileBase64: string) =>
@@ -234,7 +288,11 @@ export const api = {
   openApi: () => apiFetch<Record<string, unknown>>('/api/openapi.json'),
   getDoc: (slug: string) => apiFetch<{ slug: string; filename: string; content: string }>(`/api/docs/${encodeURIComponent(slug)}`),
 
-  async downloadExport(sessionId: string, format: 'pdf' | 'docx' | 'cover-letter-pdf', suggestedName: string) {
+  async downloadExport(
+    sessionId: string,
+    format: 'pdf' | 'docx' | 'txt' | 'cover-letter-pdf' | 'cover-letter-docx' | 'cover-letter-txt',
+    suggestedName: string
+  ) {
     const headers: Record<string, string> = {};
     if (inMemoryToken) headers.Authorization = `Bearer ${inMemoryToken}`;
     const res = await fetch(`/api/sessions/${encodeURIComponent(sessionId)}/export/${format}`, { headers });

@@ -180,6 +180,17 @@ export function extractSkillsFromText(text: string): string[] {
       if (/\b(Golang|Go\s*\(Golang\)|Go,\s*(Python|Java|Rust)|written\s+in\s+Go|using\s+Go)\b/.test(text)) found.add('Go');
       continue;
     }
+    if (skill === 'Express') {
+      // Avoid matching the English verb "express" (e.g., "express my interest", "express gratitude")
+      if (
+        /\b(Express\.js|ExpressJS)\b/i.test(text) ||
+        (/\bExpress\b/.test(text) && !/\bExpress\s+(my|our|their|his|her|interest|gratitude|thanks|enthusiasm|appreciation|concerns?|views?|thoughts?|confidence)\b/i.test(text)) ||
+        /\b(node\.?js|using|with|in|built\s+on|framework)\s+express\b/i.test(text)
+      ) {
+        found.add('Express');
+      }
+      continue;
+    }
     const regex = new RegExp(`(^|[^a-zA-Z0-9+#])${escaped}([^a-zA-Z0-9+#]|$)`, skill.length <= 3 ? '' : 'i');
     if (regex.test(text)) {
       found.add(skill);

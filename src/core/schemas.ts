@@ -329,6 +329,15 @@ export const SessionStatusSchema = z.enum([
 ]);
 export type SessionStatus = z.infer<typeof SessionStatusSchema>;
 
+export const ApplicationStageSchema = z.enum([
+  'draft',
+  'applied',
+  'interviewing',
+  'offer',
+  'archived',
+]);
+export type ApplicationStage = z.infer<typeof ApplicationStageSchema>;
+
 export const SessionStateSchema = z.object({
   id: z.string(),
   ownerId: z.string().default('anonymous'),
@@ -337,6 +346,9 @@ export const SessionStateSchema = z.object({
   engineMode: EngineModeSchema.default('offline-local'),
   templateId: TemplateIdSchema.default('modern-linear'),
   includeCoverLetter: z.boolean().default(true),
+  applicationStage: ApplicationStageSchema.optional(),
+  applicationNote: z.string().max(400).optional(),
+  appliedDate: z.string().max(40).optional(),
   createdAt: z.string(),
   updatedAt: z.string(),
   jobDescriptionRaw: z.string(),

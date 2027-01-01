@@ -9,14 +9,15 @@ import express, { type NextFunction, type Request, type Response } from 'express
 import fs from 'node:fs';
 import path from 'node:path';
 import { z } from 'zod';
-import { createServer as createViteServer } from 'vite';
 import { APP_CONFIG } from './src/core/config';
 import {
+  ApplicationStageSchema,
   BatchScanRequestSchema,
   CandidateProfileSchema,
   EngineModeSchema,
   TemplateIdSchema,
   WorkflowPathSchema,
+  type SessionState,
 } from './src/core/schemas';
 import {
   OrchestratorError,
@@ -27,9 +28,21 @@ import {
   updateCandidateProfile,
 } from './src/core/orchestrator';
 import { runBatchAtsScan, type ResolvedBatchVariant } from './src/core/batchAts';
+import { applyDraftEdit } from './src/core/draftEditor';
+import {
+  applyCoverLetterEdit,
+  generateVerifiedCoverLetterForSession,
+} from './src/core/coverLetterEditor';
 import { runGoldenEvaluation } from './src/core/evaluator';
 import { extractTextFromBuffer, fetchJobPostingUrl } from './src/server/documentParser';
-import { renderCoverLetterToPdf, renderCvToDocx, renderCvToPdf } from './src/server/renderers';
+import {
+  renderCoverLetterToDocx,
+  renderCoverLetterToPdf,
+  renderCoverLetterToTxt,
+  renderCvToDocx,
+  renderCvToPdf,
+  renderCvToTxt,
+} from './src/server/renderers';
 import {
   type AuthedRequest,
   attachOptionalAuth,
@@ -213,9 +226,8 @@ function requireOwnedSession(req: AuthedRequest, res: Response) {
   return session;
 }
 
-app.get('/api/sessions', (req: AuthedRequest, res) => {
-  const ownerId = getCallerOwnerId(req);
-  const items = listSessionsForOwner(ownerId).map((s) => ({
+function toSessionSummary(s: SessionState) {
+  return {
     id: s.id,
     path: s.path,
     status: s.status,
@@ -224,9 +236,18 @@ app.get('/api/sessions', (req: AuthedRequest, res) => {
     candidateName: s.candidateProfile.fullName,
     atsBefore: s.atsBefore?.score,
     atsAfter: s.atsAfter?.score,
+    fitLevel: s.atsAfter?.fitLevel ?? s.atsBefore?.fitLevel ?? s.gapAnalysis?.fitLevel,
+    applicationStage: s.applicationStage ?? 'draft',
+    applicationNote: s.applicationNote,
+    appliedDate: s.appliedDate,
     templateId: s.templateId,
     updatedAt: s.updatedAt,
-  }));
+  };
+}
+
+app.get('/api/sessions', (req: AuthedRequest, res) => {
+  const ownerId = getCallerOwnerId(req);
+  const items = listSessionsForOwner(ownerId).map(toSessionSummary);
   return res.json({ sessions: items });
 });
 
@@ -273,6 +294,50 @@ app.delete('/api/sessions/:id', (req: AuthedRequest, res) => {
   if (!session) return;
   deleteSessionById(session.id);
   return res.status(204).send();
+});
+
+const TrackingPatchSchema = z.object({
+  applicationStage: ApplicationStageSchema.optional(),
+  applicationNote: z.string().max(400).optional(),
+  appliedDate: z.string().max(40).optional(),
+});
+
+app.patch('/api/sessions/:id/tracking', (req: AuthedRequest, res) => {
+  const session = requireOwnedSession(req, res);
+  if (!session) return;
+  const parsed = TrackingPatchSchema.safeParse(req.body || {});
+  if (!parsed.success) {
+    return res.status(422).json({
+      error: 'VALIDATION_ERROR',
+      message: 'Invalid tracking update payload.',
+    });
+  }
+
+  const nextStage = parsed.data.applicationStage ?? session.applicationStage ?? 'draft';
+  const noteTrimmed =
+    parsed.data.applicationNote !== undefined
+      ? parsed.data.applicationNote.trim()
+      : session.applicationNote;
+
+  let nextAppliedDate =
+    parsed.data.appliedDate !== undefined
+      ? parsed.data.appliedDate.trim() || undefined
+      : session.appliedDate;
+
+  if (parsed.data.applicationStage === 'applied' && !nextAppliedDate) {
+    nextAppliedDate = new Date().toISOString().slice(0, 10);
+  }
+
+  const updated: SessionState = {
+    ...session,
+    applicationStage: nextStage,
+    applicationNote: noteTrimmed ? noteTrimmed : undefined,
+    appliedDate: nextAppliedDate,
+    updatedAt: new Date().toISOString(),
+  };
+
+  saveSession(updated);
+  return res.status(200).json(toSessionSummary(updated));
 });
 
 const AnswerSchema = z.object({
@@ -373,6 +438,123 @@ app.post('/api/sessions/:id/generate', async (req: AuthedRequest, res) => {
   }
 });
 
+const DraftPatchSchema = z
+  .object({
+    summary: z.string().max(4000).optional(),
+    skills: z.array(z.string().max(120)).max(120).optional(),
+    experienceEdit: z
+      .object({
+        experienceId: z.string().min(1).max(120),
+        bullets: z
+          .array(
+            z.object({
+              id: z.string().max(120).optional(),
+              text: z.string().max(1000),
+            })
+          )
+          .max(25),
+      })
+      .optional(),
+  })
+  .refine((d) => d.summary !== undefined || d.skills !== undefined || d.experienceEdit !== undefined, {
+    message: 'Provide summary, skills, or experienceEdit.',
+  });
+
+app.patch('/api/sessions/:id/draft', (req: AuthedRequest, res) => {
+  try {
+    const session = requireOwnedSession(req, res);
+    if (!session) return;
+    const parsed = DraftPatchSchema.safeParse(req.body || {});
+    if (!parsed.success) {
+      return res.status(422).json({
+        error: 'VALIDATION_ERROR',
+        message: 'Invalid inline draft edit payload.',
+      });
+    }
+
+    const result = applyDraftEdit({ session, patch: parsed.data });
+    if (!result.ok) {
+      const status =
+        result.code === 'NO_DRAFT'
+          ? 409
+          : result.code === 'EXPERIENCE_NOT_FOUND'
+          ? 404
+          : 422;
+      return res.status(status).json({
+        error: result.code,
+        message: result.message,
+        rejectedClaims: result.rejectedClaims,
+      });
+    }
+
+    saveSession(result.session);
+    return res.status(200).json({
+      session: result.session,
+      atsBeforeEdit: result.atsBeforeEdit,
+      atsAfterEdit: result.atsAfterEdit,
+      atsDelta: result.atsDelta,
+      summaryOfChange: result.summaryOfChange,
+    });
+  } catch (err) {
+    return sendApiError(res, err);
+  }
+});
+
+const CoverLetterPatchSchema = z.object({
+  subject: z.string().min(1).max(240),
+  greeting: z.string().min(1).max(160),
+  paragraphs: z.array(z.string().max(4000)).min(1).max(10),
+  signOff: z.string().min(1).max(240),
+});
+
+app.post('/api/sessions/:id/cover-letter', (req: AuthedRequest, res) => {
+  try {
+    const session = requireOwnedSession(req, res);
+    if (!session) return;
+    if (!session.cvDraft) {
+      return res.status(409).json({
+        error: 'CV_NOT_GENERATED',
+        message: 'Generate the CV before creating a cover letter.',
+      });
+    }
+    const updated = generateVerifiedCoverLetterForSession(session);
+    saveSession(updated);
+    return res.status(200).json(updated);
+  } catch (err) {
+    return sendApiError(res, err);
+  }
+});
+
+app.patch('/api/sessions/:id/cover-letter', (req: AuthedRequest, res) => {
+  try {
+    const session = requireOwnedSession(req, res);
+    if (!session) return;
+    const parsed = CoverLetterPatchSchema.safeParse(req.body || {});
+    if (!parsed.success) {
+      return res.status(422).json({
+        error: 'VALIDATION_ERROR',
+        message: 'Provide a non-empty subject, greeting, at least one paragraph, and sign-off.',
+      });
+    }
+    const result = applyCoverLetterEdit({ session, patch: parsed.data });
+    if (!result.ok) {
+      return res.status(422).json({
+        error: result.code,
+        message: result.message,
+        rejectedClaims: result.rejectedClaims,
+      });
+    }
+    saveSession(result.session);
+    return res.status(200).json({
+      session: result.session,
+      wordCount: result.wordCount,
+      verifiedSentences: result.verifiedSentences,
+    });
+  } catch (err) {
+    return sendApiError(res, err);
+  }
+});
+
 app.get('/api/sessions/:id/export/:format', async (req: AuthedRequest, res) => {
   try {
     const session = requireOwnedSession(req, res);
@@ -380,7 +562,7 @@ app.get('/api/sessions/:id/export/:format', async (req: AuthedRequest, res) => {
     if (!session.cvDraft) {
       return res.status(409).json({
         error: 'CV_NOT_GENERATED',
-        message: 'Generate the CV before downloading PDF or DOCX files.',
+        message: 'Generate the CV before downloading PDF, DOCX, or TXT files.',
       });
     }
 
@@ -404,16 +586,46 @@ app.get('/api/sessions/:id/export/:format', async (req: AuthedRequest, res) => {
       res.setHeader('Content-Disposition', `attachment; filename="${safeName}_TruthCV.docx"`);
       return res.send(buf);
     }
+    if (format === 'txt') {
+      const buf = renderCvToTxt(session.cvDraft);
+      res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+      res.setHeader('Content-Disposition', `attachment; filename="${safeName}_TruthCV.txt"`);
+      return res.send(buf);
+    }
     if (format === 'cover-letter-pdf') {
       if (!session.coverLetter) {
         return res.status(404).json({ error: 'NO_COVER_LETTER', message: 'Cover letter was not generated.' });
       }
-      const buf = await renderCoverLetterToPdf(session.coverLetter);
+      const buf = await renderCoverLetterToPdf(session.coverLetter, session.cvDraft);
       res.setHeader('Content-Type', 'application/pdf');
       res.setHeader('Content-Disposition', `attachment; filename="${safeName}_CoverLetter.pdf"`);
       return res.send(buf);
     }
-    return res.status(400).json({ error: 'INVALID_FORMAT', message: 'Use pdf, docx, or cover-letter-pdf.' });
+    if (format === 'cover-letter-docx') {
+      if (!session.coverLetter) {
+        return res.status(404).json({ error: 'NO_COVER_LETTER', message: 'Cover letter was not generated.' });
+      }
+      const buf = await renderCoverLetterToDocx(session.coverLetter, session.cvDraft);
+      res.setHeader(
+        'Content-Type',
+        'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+      );
+      res.setHeader('Content-Disposition', `attachment; filename="${safeName}_CoverLetter.docx"`);
+      return res.send(buf);
+    }
+    if (format === 'cover-letter-txt') {
+      if (!session.coverLetter) {
+        return res.status(404).json({ error: 'NO_COVER_LETTER', message: 'Cover letter was not generated.' });
+      }
+      const buf = renderCoverLetterToTxt(session.coverLetter);
+      res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+      res.setHeader('Content-Disposition', `attachment; filename="${safeName}_CoverLetter.txt"`);
+      return res.send(buf);
+    }
+    return res.status(400).json({
+      error: 'INVALID_FORMAT',
+      message: 'Use pdf, docx, txt, cover-letter-pdf, cover-letter-docx, or cover-letter-txt.',
+    });
   } catch (err) {
     return sendApiError(res, err);
   }
@@ -697,6 +909,7 @@ async function bootstrap() {
   const port = Number(process.env.PORT || 3000);
 
   if (!isProd) {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
@@ -715,4 +928,7 @@ async function bootstrap() {
   });
 }
 
-bootstrap();
+bootstrap().catch((err) => {
+  console.error('[TruthCV] Fatal startup error:', err);
+  process.exit(1);
+});

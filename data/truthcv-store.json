@@ -5489,9 +5489,3841 @@
           "timestamp": "2026-12-25T21:29:08.003Z"
         }
       ]
+    },
+    "ses-my7pj8lj-120": {
+      "id": "ses-my7pj8lj-120",
+      "ownerId": "anonymous",
+      "path": "optimize",
+      "status": "generated",
+      "engineMode": "offline-local",
+      "templateId": "modern-linear",
+      "includeCoverLetter": true,
+      "createdAt": "2026-12-28T20:06:00.775Z",
+      "updatedAt": "2026-12-28T20:06:00.798Z",
+      "jobDescriptionRaw": "Senior Backend Engineer\nCompany: Northstar Cloud Systems\nLocation: Remote\n\nAbout the Role\nWe are seeking a Senior Backend Engineer with 4+ years of experience building scalable REST APIs, distributed services, and reliable data pipelines.\n\nMust Have Requirements\n- Strong production experience with Python, FastAPI, and PostgreSQL\n- Containerization and orchestration with Docker and Kubernetes\n- Cloud deployment on AWS with Terraform infrastructure as code\n- Automated testing (pytest) and CI/CD pipelines (GitHub Actions)\n- System Design and REST APIs experience\n\nNice to Have\n- Redis caching, OpenTelemetry observability, or TypeScript",
+      "originalCvText": "Elena Rostova\nSenior Backend Software Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nBackend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.\n\nSkills\nPython, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, Terraform, pytest, GitHub Actions, CI/CD, System Design, REST APIs, Redis, OpenTelemetry\n\nExperience\nSenior Software Engineer | Meridian Labs | Mar 2022 - Present\n- Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n- Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.\n- Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.\n- Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Built ETL pipelines in Python and SQL processing 4M nightly records.\n- Mentored 2 junior engineers during onboarding and code reviews.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019",
+      "originalCvFileName": "elena_cloud_tailored.txt",
+      "jobProfile": {
+        "title": "Senior Backend Engineer",
+        "company": "Northstar Cloud Systems",
+        "seniority": "senior",
+        "domain": "Software & Technology",
+        "minYearsExperience": 4,
+        "mustHaveSkills": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design"
+        ],
+        "niceToHaveSkills": [
+          "TypeScript",
+          "Redis",
+          "OpenTelemetry"
+        ],
+        "responsibilities": [
+          "Strong production experience with Python, FastAPI, and PostgreSQL",
+          "Containerization and orchestration with Docker and Kubernetes",
+          "Cloud deployment on AWS with Terraform infrastructure as code",
+          "Automated testing (pytest) and CI/CD pipelines (GitHub Actions)",
+          "System Design and REST APIs experience"
+        ],
+        "atsKeywords": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design",
+          "TypeScript",
+          "Redis",
+          "OpenTelemetry"
+        ],
+        "filteredNoiseKeywords": [
+          {
+            "term": "backend",
+            "category": "title-word",
+            "reason": "Generic job title or seniority word \"backend\" excluded from skill matching."
+          },
+          {
+            "term": "engineer",
+            "category": "title-word",
+            "reason": "Generic job title or seniority word \"engineer\" excluded from skill matching."
+          },
+          {
+            "term": "senior",
+            "category": "title-word",
+            "reason": "Generic job title or seniority word \"senior\" excluded from skill matching."
+          },
+          {
+            "term": "reliable",
+            "category": "filler-adjective",
+            "reason": "Filler adjective \"reliable\" describes tone or style rather than a verifiable requirement."
+          },
+          {
+            "term": "scalable",
+            "category": "filler-adjective",
+            "reason": "Filler adjective \"scalable\" describes tone or style rather than a verifiable requirement."
+          },
+          {
+            "term": "strong",
+            "category": "filler-adjective",
+            "reason": "Filler adjective \"strong\" describes tone or style rather than a verifiable requirement."
+          },
+          {
+            "term": "experience",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"experience\" excluded for sharper signal."
+          },
+          {
+            "term": "cloud",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"cloud\" excluded for sharper signal."
+          },
+          {
+            "term": "pipelines",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"pipelines\" excluded for sharper signal."
+          },
+          {
+            "term": "automated",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"automated\" excluded for sharper signal."
+          },
+          {
+            "term": "building",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"building\" excluded for sharper signal."
+          },
+          {
+            "term": "caching",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"caching\" excluded for sharper signal."
+          },
+          {
+            "term": "code",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"code\" excluded for sharper signal."
+          },
+          {
+            "term": "company",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"company\" excluded for sharper signal."
+          },
+          {
+            "term": "containerization",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"containerization\" excluded for sharper signal."
+          },
+          {
+            "term": "data",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"data\" excluded for sharper signal."
+          },
+          {
+            "term": "deployment",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"deployment\" excluded for sharper signal."
+          },
+          {
+            "term": "distributed",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"distributed\" excluded for sharper signal."
+          },
+          {
+            "term": "infrastructure",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"infrastructure\" excluded for sharper signal."
+          },
+          {
+            "term": "location",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"location\" excluded for sharper signal."
+          },
+          {
+            "term": "Northstar",
+            "category": "company-context",
+            "reason": "Employer name token from \"Northstar Cloud Systems\" excluded from ATS keyword matching."
+          },
+          {
+            "term": "REST",
+            "category": "duplicate-subtoken",
+            "reason": "Already covered by kept multi-word skill \"REST APIs\" to avoid double-counting."
+          },
+          {
+            "term": "Actions",
+            "category": "duplicate-subtoken",
+            "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+          },
+          {
+            "term": "GitHub",
+            "category": "duplicate-subtoken",
+            "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+          }
+        ],
+        "vagueRequirements": false,
+        "sanitizedText": "Senior Backend Engineer\nCompany: Northstar Cloud Systems\nLocation: Remote\n\nAbout the Role\nWe are seeking a Senior Backend Engineer with 4+ years of experience building scalable REST APIs, distributed services, and reliable data pipelines.\n\nMust Have Requirements\n- Strong production experience with Python, FastAPI, and PostgreSQL\n- Containerization and orchestration with Docker and Kubernetes\n- Cloud deployment on AWS with Terraform infrastructure as code\n- Automated testing (pytest) and CI/CD pipelines (GitHub Actions)\n- System Design and REST APIs experience\n\nNice to Have\n- Redis caching, OpenTelemetry observability, or TypeScript",
+        "injectionWarnings": []
+      },
+      "candidateProfile": {
+        "fullName": "Elena Rostova",
+        "email": "elena.rostova@example.com",
+        "headline": "Senior Backend Software Engineer",
+        "rawSummary": "Backend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "Redis",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "OpenTelemetry",
+          "pytest",
+          "System Design",
+          "SQL",
+          "Microservices",
+          "ETL"
+        ],
+        "experiences": [
+          {
+            "id": "exp-my7pj8lh-103",
+            "employer": "Meridian Labs",
+            "title": "Senior Software Engineer",
+            "startDate": "Mar 2022",
+            "endDate": "Present",
+            "bullets": [
+              {
+                "id": "bul-my7pj8lh-105",
+                "text": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-104"
+                ]
+              },
+              {
+                "id": "bul-my7pj8lh-107",
+                "text": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-106"
+                ]
+              },
+              {
+                "id": "bul-my7pj8lh-109",
+                "text": "Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-108"
+                ]
+              },
+              {
+                "id": "bul-my7pj8lh-111",
+                "text": "Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-110"
+                ]
+              }
+            ],
+            "sourceSection": "CV Experience"
+          },
+          {
+            "id": "exp-my7pj8lh-113",
+            "employer": "Harbor Data Co",
+            "title": "Software Engineer",
+            "startDate": "Jan 2020",
+            "endDate": "Feb 2022",
+            "bullets": [
+              {
+                "id": "bul-my7pj8lh-115",
+                "text": "Built ETL pipelines in Python and SQL processing 4M nightly records.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-114"
+                ]
+              },
+              {
+                "id": "bul-my7pj8lh-117",
+                "text": "Mentored 2 junior engineers during onboarding and code reviews.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-116"
+                ]
+              }
+            ],
+            "sourceSection": "CV Experience"
+          }
+        ],
+        "education": [
+          {
+            "id": "edu-my7pj8li-119",
+            "degree": "B.S. in Computer Science",
+            "institution": "University of Texas at Austin",
+            "year": "2019",
+            "sourceFactIds": [
+              "fact-my7pj8lh-118"
+            ]
+          }
+        ],
+        "certifications": [],
+        "projects": [],
+        "facts": [
+          {
+            "id": "fact-my7pj8lh-83",
+            "category": "contact",
+            "text": "Elena Rostova",
+            "source": "cv-contact",
+            "sourceDetail": "CV Header",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-84",
+            "category": "summary",
+            "text": "Backend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.",
+            "source": "cv-summary",
+            "sourceDetail": "CV Summary",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-85",
+            "category": "skill",
+            "text": "Python",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-86",
+            "category": "skill",
+            "text": "FastAPI",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-87",
+            "category": "skill",
+            "text": "REST APIs",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-88",
+            "category": "skill",
+            "text": "PostgreSQL",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-89",
+            "category": "skill",
+            "text": "Redis",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-90",
+            "category": "skill",
+            "text": "AWS",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-91",
+            "category": "skill",
+            "text": "Docker",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-92",
+            "category": "skill",
+            "text": "Kubernetes",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-93",
+            "category": "skill",
+            "text": "Terraform",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-94",
+            "category": "skill",
+            "text": "CI/CD",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-95",
+            "category": "skill",
+            "text": "GitHub Actions",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-96",
+            "category": "skill",
+            "text": "OpenTelemetry",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-97",
+            "category": "skill",
+            "text": "pytest",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-98",
+            "category": "skill",
+            "text": "System Design",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-99",
+            "category": "skill",
+            "text": "SQL",
+            "source": "cv-experience",
+            "sourceDetail": "Mentioned in CV text",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-100",
+            "category": "skill",
+            "text": "Microservices",
+            "source": "cv-experience",
+            "sourceDetail": "Mentioned in CV text",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-101",
+            "category": "skill",
+            "text": "ETL",
+            "source": "cv-experience",
+            "sourceDetail": "Mentioned in CV text",
+            "verified": true
+          },
+          {
+            "id": "fact-my7pj8lh-102",
+            "category": "title",
+            "text": "Senior Software Engineer at Meridian Labs (Mar 2022 – Present)",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7pj8lh-104",
+            "category": "experience",
+            "text": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7pj8lh-106",
+            "category": "experience",
+            "text": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7pj8lh-108",
+            "category": "experience",
+            "text": "Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7pj8lh-110",
+            "category": "experience",
+            "text": "Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7pj8lh-112",
+            "category": "title",
+            "text": "Software Engineer at Harbor Data Co (Jan 2020 – Feb 2022)",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Harbor Data Co",
+            "verified": true,
+            "employer": "Harbor Data Co",
+            "role": "Software Engineer",
+            "dateRange": "Jan 2020 – Feb 2022"
+          },
+          {
+            "id": "fact-my7pj8lh-114",
+            "category": "experience",
+            "text": "Built ETL pipelines in Python and SQL processing 4M nightly records.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Harbor Data Co",
+            "verified": true,
+            "employer": "Harbor Data Co",
+            "role": "Software Engineer",
+            "dateRange": "Jan 2020 – Feb 2022"
+          },
+          {
+            "id": "fact-my7pj8lh-116",
+            "category": "experience",
+            "text": "Mentored 2 junior engineers during onboarding and code reviews.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Harbor Data Co",
+            "verified": true,
+            "employer": "Harbor Data Co",
+            "role": "Software Engineer",
+            "dateRange": "Jan 2020 – Feb 2022"
+          },
+          {
+            "id": "fact-my7pj8lh-118",
+            "category": "education",
+            "text": "B.S. in Computer Science, University of Texas at Austin (2019)",
+            "source": "cv-education",
+            "sourceDetail": "CV Education",
+            "verified": true
+          }
+        ],
+        "contradictions": [],
+        "originalPageEstimate": 1,
+        "wasTwoColumnOrTable": false,
+        "isLinkedInExport": false,
+        "originalRawText": "Elena Rostova\nSenior Backend Software Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nBackend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.\n\nSkills\nPython, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, Terraform, pytest, GitHub Actions, CI/CD, System Design, REST APIs, Redis, OpenTelemetry\n\nExperience\nSenior Software Engineer | Meridian Labs | Mar 2022 - Present\n- Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n- Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.\n- Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.\n- Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Built ETL pipelines in Python and SQL processing 4M nightly records.\n- Mentored 2 junior engineers during onboarding and code reviews.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019"
+      },
+      "gapAnalysis": {
+        "matched": [
+          {
+            "skill": "Python",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Python)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Python)"
+          },
+          {
+            "skill": "FastAPI",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (FastAPI)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (FastAPI)"
+          },
+          {
+            "skill": "REST APIs",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (REST APIs)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (REST APIs)"
+          },
+          {
+            "skill": "PostgreSQL",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (PostgreSQL)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (PostgreSQL)"
+          },
+          {
+            "skill": "AWS",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (AWS)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (AWS)"
+          },
+          {
+            "skill": "Docker",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Docker)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Docker)"
+          },
+          {
+            "skill": "Kubernetes",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Kubernetes)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Kubernetes)"
+          },
+          {
+            "skill": "Terraform",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Terraform)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Terraform)"
+          },
+          {
+            "skill": "CI/CD",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (CI/CD)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (CI/CD)"
+          },
+          {
+            "skill": "GitHub Actions",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (GitHub Actions)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (GitHub Actions)"
+          },
+          {
+            "skill": "pytest",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (pytest)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (pytest)"
+          },
+          {
+            "skill": "System Design",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (System Design)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (System Design)"
+          },
+          {
+            "skill": "Redis",
+            "priority": "nice-to-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Redis)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Redis)"
+          },
+          {
+            "skill": "OpenTelemetry",
+            "priority": "nice-to-have",
+            "status": "matched",
+            "evidence": "Listed in skills (OpenTelemetry)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (OpenTelemetry)"
+          }
+        ],
+        "transferable": [],
+        "missing": [
+          {
+            "skill": "TypeScript",
+            "priority": "nice-to-have",
+            "status": "missing",
+            "plausibleToAsk": false,
+            "reason": "Not found in your CV. Will be omitted per the Golden Rule unless you confirm real experience."
+          }
+        ],
+        "plausibleQuestionsCount": 0,
+        "fitLevel": "strong",
+        "honestAssessment": "Strong baseline alignment: 12 of 12 must-have requirements are already verified in your CV."
+      },
+      "interviewPlan": [],
+      "questionsAskedCount": 0,
+      "maxQuestions": 5,
+      "messages": [],
+      "atsBefore": {
+        "score": 97,
+        "breakdown": {
+          "keywordCoverage": 42,
+          "mustHaveMatch": 25,
+          "sectionStructure": 15,
+          "lengthAndDensity": 10,
+          "dateAndFormatConsistency": 5
+        },
+        "matchedKeywords": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design",
+          "Redis",
+          "OpenTelemetry"
+        ],
+        "missingKeywords": [
+          "TypeScript"
+        ],
+        "transferableKeywords": [],
+        "estimatedPages": 1,
+        "warnings": [],
+        "fitLevel": "strong",
+        "honestFitNote": "Strong match: candidate directly satisfies 12 of 12 core requirements based on verified facts."
+      },
+      "guardrailEvents": [],
+      "trace": [
+        {
+          "id": "tr-grd-my7pj8lb-1n1",
+          "agent": "Guardrails",
+          "action": "Validate job description",
+          "decision": "JD authenticated and sanitized.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.767Z"
+        },
+        {
+          "id": "tr-grd-my7pj8lb-ts9",
+          "agent": "Guardrails",
+          "action": "Validate uploaded CV",
+          "decision": "CV validated and sanitized.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.767Z"
+        },
+        {
+          "id": "tr-job-my7pj8lg",
+          "agent": "JobAnalyzer",
+          "action": "Analyze target job description",
+          "decision": "Extracted \"Senior Backend Engineer\" (senior) · 12 must-have · 3 nice-to-have · 24 noise terms filtered.",
+          "status": "ok",
+          "latencyMs": 4.74,
+          "inputTokens": 160,
+          "outputTokens": 1245,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.772Z"
+        },
+        {
+          "id": "tr-parse-my7pj8li",
+          "agent": "DocumentParser",
+          "action": "Parse uploaded CV into structured profile",
+          "decision": "Extracted 2 role(s), 17 skill(s), 28 provenance-tagged facts.",
+          "status": "ok",
+          "latencyMs": 6.34,
+          "inputTokens": 277,
+          "outputTokens": 504,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.774Z"
+        },
+        {
+          "id": "tr-gap-my7pj8lj",
+          "agent": "GapAnalyst",
+          "action": "Compare CV facts against JobProfile",
+          "decision": "STRONG fit · 14 matched · 0 transferable · 1 missing (0 plausible gap question(s)).",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 85,
+          "outputTokens": 686,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.775Z"
+        },
+        {
+          "id": "tr-ats-my7pj8lj",
+          "agent": "ATSScorer",
+          "action": "Score baseline ATS fit",
+          "decision": "Score 97/100 · STRONG FIT · 14/15 keywords matched.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 320,
+          "outputTokens": 136,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.775Z"
+        },
+        {
+          "id": "tr-int-planb-my7pj8lj",
+          "agent": "FactGatherer",
+          "action": "Plan Path B gap interview",
+          "decision": "No plausible gap questions needed; ready for Profile Review.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 686,
+          "outputTokens": 1,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.775Z"
+        },
+        {
+          "id": "tr-wr-my7pj8lm",
+          "agent": "CVWriter",
+          "action": "Draft tailored CV (modern-linear)",
+          "decision": "Drafted 1-page ATS-safe single-column CV · 17 verified skills · 2 roles · 3 change log entries.",
+          "status": "ok",
+          "latencyMs": 1.56,
+          "inputTokens": 1519,
+          "outputTokens": 279,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.778Z"
+        },
+        {
+          "id": "tr-fc-my7pj8lz",
+          "agent": "FactChecker",
+          "action": "Independent claim audit (pass 1/3)",
+          "decision": "PASS · All 7 claims verified · 100% fact preservation · 0.0% fabrication.",
+          "status": "ok",
+          "latencyMs": 13.23,
+          "inputTokens": 559,
+          "outputTokens": 224,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.791Z"
+        },
+        {
+          "id": "tr-ats-my7pj8m0",
+          "agent": "ATSScorer",
+          "action": "Score optimized CV (before vs after)",
+          "decision": "Score 97/100 (97 → 97) · STRONG FIT · 14/15 keywords matched.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 322,
+          "outputTokens": 140,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.792Z"
+        },
+        {
+          "id": "tr-cl-my7pj8m1",
+          "agent": "CoverLetterAgent",
+          "action": "Draft tailored 3-paragraph cover letter",
+          "decision": "Drafted 3-paragraph letter using only verified facts (pending Fact-Checker audit).",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 167,
+          "outputTokens": 188,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.793Z"
+        },
+        {
+          "id": "tr-fc-cl-my7pj8m6",
+          "agent": "FactChecker",
+          "action": "Verify cover letter claims",
+          "decision": "Pruned 1 unsupported cover letter sentence(s).",
+          "status": "warning",
+          "latencyMs": 5.38,
+          "inputTokens": 188,
+          "outputTokens": 144,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:06:00.798Z"
+        }
+      ],
+      "cvDraft": {
+        "templateId": "modern-linear",
+        "fullName": "Elena Rostova",
+        "contactLine": "elena.rostova@example.com",
+        "headline": "Senior Software Engineer",
+        "summary": "Senior Software Engineer with verified experience at Meridian Labs using Python, FastAPI, REST APIs, PostgreSQL, AWS.",
+        "sectionOrder": [
+          "SUMMARY",
+          "EXPERIENCE",
+          "SKILLS",
+          "PROJECTS",
+          "EDUCATION",
+          "CERTIFICATIONS"
+        ],
+        "skills": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design",
+          "Redis",
+          "OpenTelemetry",
+          "SQL",
+          "Microservices",
+          "ETL"
+        ],
+        "experiences": [
+          {
+            "id": "exp-my7pj8lh-103",
+            "employer": "Meridian Labs",
+            "title": "Senior Software Engineer",
+            "startDate": "Mar 2022",
+            "endDate": "Present",
+            "bullets": [
+              {
+                "id": "bul-my7pj8lh-107",
+                "text": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-106"
+                ]
+              },
+              {
+                "id": "bul-my7pj8lh-105",
+                "text": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-104"
+                ]
+              },
+              {
+                "id": "bul-my7pj8lh-109",
+                "text": "Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-108"
+                ]
+              },
+              {
+                "id": "bul-my7pj8lh-111",
+                "text": "Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-110"
+                ]
+              }
+            ],
+            "sourceSection": "CV Experience"
+          },
+          {
+            "id": "exp-my7pj8lh-113",
+            "employer": "Harbor Data Co",
+            "title": "Software Engineer",
+            "startDate": "Jan 2020",
+            "endDate": "Feb 2022",
+            "bullets": [
+              {
+                "id": "bul-my7pj8lh-115",
+                "text": "Built ETL pipelines in Python and SQL processing 4M nightly records.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-114"
+                ]
+              },
+              {
+                "id": "bul-my7pj8lh-117",
+                "text": "Mentored 2 junior engineers during onboarding and code reviews.",
+                "sourceFactIds": [
+                  "fact-my7pj8lh-116"
+                ]
+              }
+            ],
+            "sourceSection": "CV Experience"
+          }
+        ],
+        "projects": [],
+        "education": [
+          {
+            "id": "edu-my7pj8li-119",
+            "degree": "B.S. in Computer Science",
+            "institution": "University of Texas at Austin",
+            "year": "2019",
+            "sourceFactIds": [
+              "fact-my7pj8lh-118"
+            ]
+          }
+        ],
+        "certifications": [],
+        "changeLog": [
+          {
+            "id": "chg-order-my7pj8lk",
+            "section": "Layout",
+            "action": "reordered",
+            "before": "Original upload order",
+            "after": "SUMMARY → EXPERIENCE → SKILLS → PROJECTS → EDUCATION",
+            "reason": "Ordered sections for modern-linear template and Senior Backend Engineer ATS readability (single column)."
+          },
+          {
+            "id": "chg-reord-exp-my7pj8lh-103",
+            "section": "EXPERIENCE (Meridian Labs)",
+            "action": "emphasized",
+            "before": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 d",
+            "after": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terra",
+            "reason": "Promoted most JD-relevant verified achievement to the top of Meridian Labs."
+          },
+          {
+            "id": "chg-sum-my7pj8ll",
+            "section": "SUMMARY",
+            "action": "reworded",
+            "before": "Backend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services f",
+            "after": "Senior Software Engineer with verified experience at Meridian Labs using Python, FastAPI, REST APIs, PostgreSQ",
+            "reason": "Aligned summary wording to highlight verified JD-matching skills without adding new claims."
+          }
+        ],
+        "plainText": "ELENA ROSTOVA\nSenior Software Engineer\nelena.rostova@example.com\n\nSUMMARY\nSenior Software Engineer with verified experience at Meridian Labs using Python, FastAPI, REST APIs, PostgreSQL, AWS.\n\nEXPERIENCE\nSenior Software Engineer | Meridian Labs | Mar 2022 - Present\n- Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.\n- Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n- Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.\n- Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Built ETL pipelines in Python and SQL processing 4M nightly records.\n- Mentored 2 junior engineers during onboarding and code reviews.\n\nSKILLS\nPython | FastAPI | REST APIs | PostgreSQL | AWS | Docker | Kubernetes | Terraform | CI/CD | GitHub Actions | pytest | System Design | Redis | OpenTelemetry | SQL | Microservices | ETL\n\nEDUCATION\nB.S. in Computer Science | University of Texas at Austin | 2019",
+        "estimatedPages": 1
+      },
+      "factCheckReport": {
+        "totalClaims": 7,
+        "verifiedCount": 7,
+        "rejectedCount": 0,
+        "removedCount": 0,
+        "rewriteAttemptsUsed": 1,
+        "maxRetriesAllowed": 3,
+        "fabricationRate": 0,
+        "factPreservationScore": 100,
+        "passed": true,
+        "verdicts": [
+          {
+            "id": "vc-my7pj8lv-5156",
+            "section": "summary",
+            "claimText": "Senior Software Engineer with verified experience at Meridian Labs using Python, FastAPI, REST APIs, PostgreSQL, AWS.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7pj8lh-83",
+              "fact-my7pj8lh-84",
+              "fact-my7pj8lh-85",
+              "fact-my7pj8lh-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (90% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7pj8lx-kxbd",
+            "section": "experience:Meridian Labs",
+            "claimText": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7pj8lh-83",
+              "fact-my7pj8lh-84",
+              "fact-my7pj8lh-85",
+              "fact-my7pj8lh-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7pj8lx-j2c3",
+            "section": "experience:Meridian Labs",
+            "claimText": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7pj8lh-83",
+              "fact-my7pj8lh-84",
+              "fact-my7pj8lh-85",
+              "fact-my7pj8lh-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7pj8ly-oots",
+            "section": "experience:Meridian Labs",
+            "claimText": "Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7pj8lh-83",
+              "fact-my7pj8lh-84",
+              "fact-my7pj8lh-85",
+              "fact-my7pj8lh-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7pj8ly-ydrz",
+            "section": "experience:Meridian Labs",
+            "claimText": "Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7pj8lh-83",
+              "fact-my7pj8lh-84",
+              "fact-my7pj8lh-85",
+              "fact-my7pj8lh-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7pj8ly-3zb7",
+            "section": "experience:Harbor Data Co",
+            "claimText": "Built ETL pipelines in Python and SQL processing 4M nightly records.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7pj8lh-83",
+              "fact-my7pj8lh-84",
+              "fact-my7pj8lh-85",
+              "fact-my7pj8lh-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7pj8lz-y15g",
+            "section": "experience:Harbor Data Co",
+            "claimText": "Mentored 2 junior engineers during onboarding and code reviews.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7pj8lh-83",
+              "fact-my7pj8lh-84",
+              "fact-my7pj8lh-85",
+              "fact-my7pj8lh-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          }
+        ]
+      },
+      "atsAfter": {
+        "score": 97,
+        "beforeScore": 97,
+        "breakdown": {
+          "keywordCoverage": 42,
+          "mustHaveMatch": 25,
+          "sectionStructure": 15,
+          "lengthAndDensity": 10,
+          "dateAndFormatConsistency": 5
+        },
+        "matchedKeywords": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design",
+          "Redis",
+          "OpenTelemetry"
+        ],
+        "missingKeywords": [
+          "TypeScript"
+        ],
+        "transferableKeywords": [],
+        "estimatedPages": 1,
+        "warnings": [],
+        "fitLevel": "strong",
+        "honestFitNote": "Strong match: candidate directly satisfies 12 of 12 core requirements based on verified facts."
+      },
+      "coverLetter": {
+        "subject": "Application for Senior Backend Engineer — Elena Rostova",
+        "greeting": "Dear Hiring Team at Northstar Cloud Systems,",
+        "paragraphs": [
+          "My verified experience includes Python, FastAPI, REST APIs, PostgreSQL.",
+          "Most recently, as Senior Software Engineer at Meridian Labs (Mar 2022 to Present), I contributed directly to hands-on delivery. In particular: Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+          "I would welcome the opportunity to discuss how my verified experience can support Northstar Cloud Systems. Thank you for your time and consideration."
+        ],
+        "signOff": "Sincerely,\nElena Rostova\nelena.rostova@example.com",
+        "plainText": "Application for Senior Backend Engineer — Elena Rostova\n\nDear Hiring Team at Northstar Cloud Systems,\n\nMy verified experience includes Python, FastAPI, REST APIs, PostgreSQL.\n\nMost recently, as Senior Software Engineer at Meridian Labs (Mar 2022 to Present), I contributed directly to hands-on delivery. In particular: Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n\nI would welcome the opportunity to discuss how my verified experience can support Northstar Cloud Systems. Thank you for your time and consideration.\n\nSincerely,\nElena Rostova\nelena.rostova@example.com",
+        "factCheckPassed": false,
+        "verdicts": [
+          {
+            "id": "vc-my7pj8m3-yzjx",
+            "section": "cover-letter",
+            "claimText": "I am writing to express my interest in the Senior Backend Engineer position at Northstar Cloud Systems.",
+            "verdict": "rejected",
+            "matchedFactIds": [],
+            "reason": "Unsupported skill/tool claimed: Express (absent from CandidateProfile).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7pj8m5-ftus",
+            "section": "cover-letter",
+            "claimText": "My verified experience includes Python, FastAPI, REST APIs, PostgreSQL.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7pj8lh-83",
+              "fact-my7pj8lh-84",
+              "fact-my7pj8lh-85",
+              "fact-my7pj8lh-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (67% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-cl-my7pj8m5-gan",
+            "section": "cover-letter",
+            "claimText": "Most recently, as Senior Software Engineer at Meridian Labs (Mar 2022 to Present), I contributed directly to hands-on delivery.",
+            "verdict": "verified",
+            "matchedFactIds": [],
+            "reason": "Courtesy statement contains no factual claims or metrics.",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7pj8m5-4o7s",
+            "section": "cover-letter",
+            "claimText": "In particular: Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7pj8lh-83",
+              "fact-my7pj8lh-84",
+              "fact-my7pj8lh-85",
+              "fact-my7pj8lh-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (94% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-cl-my7pj8m6-wuf",
+            "section": "cover-letter",
+            "claimText": "I would welcome the opportunity to discuss how my verified experience can support Northstar Cloud Systems.",
+            "verdict": "verified",
+            "matchedFactIds": [],
+            "reason": "Courtesy statement contains no factual claims or metrics.",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-cl-my7pj8m6-84r",
+            "section": "cover-letter",
+            "claimText": "Thank you for your time and consideration.",
+            "verdict": "verified",
+            "matchedFactIds": [],
+            "reason": "Courtesy statement contains no factual claims or metrics.",
+            "retryAttempt": 1
+          }
+        ]
+      }
+    },
+    "ses-my7r0ih1-120": {
+      "id": "ses-my7r0ih1-120",
+      "ownerId": "anonymous",
+      "path": "optimize",
+      "status": "generated",
+      "engineMode": "offline-local",
+      "templateId": "modern-linear",
+      "includeCoverLetter": true,
+      "createdAt": "2026-12-28T20:47:26.342Z",
+      "updatedAt": "2026-12-31T17:55:20.268Z",
+      "jobDescriptionRaw": "Senior Backend Engineer\nCompany: Northstar Cloud Systems\nLocation: Remote\n\nAbout the Role\nWe are seeking a Senior Backend Engineer with 4+ years of experience building scalable REST APIs, distributed services, and reliable data pipelines.\n\nMust Have Requirements\n- Strong production experience with Python, FastAPI, and PostgreSQL\n- Containerization and orchestration with Docker and Kubernetes\n- Cloud deployment on AWS with Terraform infrastructure as code\n- Automated testing (pytest) and CI/CD pipelines (GitHub Actions)\n- System Design and REST APIs experience\n\nNice to Have\n- Redis caching, OpenTelemetry observability, or TypeScript",
+      "originalCvText": "Elena Rostova\nSenior Backend Software Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nBackend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.\n\nSkills\nPython, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, Terraform, pytest, GitHub Actions, CI/CD, System Design, REST APIs, Redis, OpenTelemetry\n\nExperience\nSenior Software Engineer | Meridian Labs | Mar 2022 - Present\n- Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n- Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.\n- Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.\n- Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Built ETL pipelines in Python and SQL processing 4M nightly records.\n- Mentored 2 junior engineers during onboarding and code reviews.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019",
+      "originalCvFileName": "elena_cloud_tailored.txt",
+      "jobProfile": {
+        "title": "Senior Backend Engineer",
+        "company": "Northstar Cloud Systems",
+        "seniority": "senior",
+        "domain": "Software & Technology",
+        "minYearsExperience": 4,
+        "mustHaveSkills": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design"
+        ],
+        "niceToHaveSkills": [
+          "TypeScript",
+          "Redis",
+          "OpenTelemetry"
+        ],
+        "responsibilities": [
+          "Strong production experience with Python, FastAPI, and PostgreSQL",
+          "Containerization and orchestration with Docker and Kubernetes",
+          "Cloud deployment on AWS with Terraform infrastructure as code",
+          "Automated testing (pytest) and CI/CD pipelines (GitHub Actions)",
+          "System Design and REST APIs experience"
+        ],
+        "atsKeywords": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design",
+          "TypeScript",
+          "Redis",
+          "OpenTelemetry"
+        ],
+        "filteredNoiseKeywords": [
+          {
+            "term": "backend",
+            "category": "title-word",
+            "reason": "Generic job title or seniority word \"backend\" excluded from skill matching."
+          },
+          {
+            "term": "engineer",
+            "category": "title-word",
+            "reason": "Generic job title or seniority word \"engineer\" excluded from skill matching."
+          },
+          {
+            "term": "senior",
+            "category": "title-word",
+            "reason": "Generic job title or seniority word \"senior\" excluded from skill matching."
+          },
+          {
+            "term": "reliable",
+            "category": "filler-adjective",
+            "reason": "Filler adjective \"reliable\" describes tone or style rather than a verifiable requirement."
+          },
+          {
+            "term": "scalable",
+            "category": "filler-adjective",
+            "reason": "Filler adjective \"scalable\" describes tone or style rather than a verifiable requirement."
+          },
+          {
+            "term": "strong",
+            "category": "filler-adjective",
+            "reason": "Filler adjective \"strong\" describes tone or style rather than a verifiable requirement."
+          },
+          {
+            "term": "experience",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"experience\" excluded for sharper signal."
+          },
+          {
+            "term": "cloud",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"cloud\" excluded for sharper signal."
+          },
+          {
+            "term": "pipelines",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"pipelines\" excluded for sharper signal."
+          },
+          {
+            "term": "automated",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"automated\" excluded for sharper signal."
+          },
+          {
+            "term": "building",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"building\" excluded for sharper signal."
+          },
+          {
+            "term": "caching",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"caching\" excluded for sharper signal."
+          },
+          {
+            "term": "code",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"code\" excluded for sharper signal."
+          },
+          {
+            "term": "company",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"company\" excluded for sharper signal."
+          },
+          {
+            "term": "containerization",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"containerization\" excluded for sharper signal."
+          },
+          {
+            "term": "data",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"data\" excluded for sharper signal."
+          },
+          {
+            "term": "deployment",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"deployment\" excluded for sharper signal."
+          },
+          {
+            "term": "distributed",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"distributed\" excluded for sharper signal."
+          },
+          {
+            "term": "infrastructure",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"infrastructure\" excluded for sharper signal."
+          },
+          {
+            "term": "location",
+            "category": "stop-word",
+            "reason": "Common job-description boilerplate term \"location\" excluded for sharper signal."
+          },
+          {
+            "term": "Northstar",
+            "category": "company-context",
+            "reason": "Employer name token from \"Northstar Cloud Systems\" excluded from ATS keyword matching."
+          },
+          {
+            "term": "REST",
+            "category": "duplicate-subtoken",
+            "reason": "Already covered by kept multi-word skill \"REST APIs\" to avoid double-counting."
+          },
+          {
+            "term": "Actions",
+            "category": "duplicate-subtoken",
+            "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+          },
+          {
+            "term": "GitHub",
+            "category": "duplicate-subtoken",
+            "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+          }
+        ],
+        "vagueRequirements": false,
+        "sanitizedText": "Senior Backend Engineer\nCompany: Northstar Cloud Systems\nLocation: Remote\n\nAbout the Role\nWe are seeking a Senior Backend Engineer with 4+ years of experience building scalable REST APIs, distributed services, and reliable data pipelines.\n\nMust Have Requirements\n- Strong production experience with Python, FastAPI, and PostgreSQL\n- Containerization and orchestration with Docker and Kubernetes\n- Cloud deployment on AWS with Terraform infrastructure as code\n- Automated testing (pytest) and CI/CD pipelines (GitHub Actions)\n- System Design and REST APIs experience\n\nNice to Have\n- Redis caching, OpenTelemetry observability, or TypeScript",
+        "injectionWarnings": []
+      },
+      "candidateProfile": {
+        "fullName": "Elena Rostova",
+        "email": "elena.rostova@example.com",
+        "headline": "Senior Backend Software Engineer",
+        "rawSummary": "Backend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "Redis",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "OpenTelemetry",
+          "pytest",
+          "System Design",
+          "SQL",
+          "Microservices",
+          "ETL"
+        ],
+        "experiences": [
+          {
+            "id": "exp-my7r0ih0-103",
+            "employer": "Meridian Labs",
+            "title": "Senior Software Engineer",
+            "startDate": "Mar 2022",
+            "endDate": "Present",
+            "bullets": [
+              {
+                "id": "bul-my7r0ih0-105",
+                "text": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-104"
+                ]
+              },
+              {
+                "id": "bul-my7r0ih0-107",
+                "text": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-106"
+                ]
+              },
+              {
+                "id": "bul-my7r0ih0-109",
+                "text": "Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-108"
+                ]
+              },
+              {
+                "id": "bul-my7r0ih0-111",
+                "text": "Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-110"
+                ]
+              }
+            ],
+            "sourceSection": "CV Experience"
+          },
+          {
+            "id": "exp-my7r0ih0-113",
+            "employer": "Harbor Data Co",
+            "title": "Software Engineer",
+            "startDate": "Jan 2020",
+            "endDate": "Feb 2022",
+            "bullets": [
+              {
+                "id": "bul-my7r0ih0-115",
+                "text": "Built ETL pipelines in Python and SQL processing 4M nightly records.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-114"
+                ]
+              },
+              {
+                "id": "bul-my7r0ih0-117",
+                "text": "Mentored 2 junior engineers during onboarding and code reviews.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-116"
+                ]
+              }
+            ],
+            "sourceSection": "CV Experience"
+          }
+        ],
+        "education": [
+          {
+            "id": "edu-my7r0ih0-119",
+            "degree": "B.S. in Computer Science",
+            "institution": "University of Texas at Austin",
+            "year": "2019",
+            "sourceFactIds": [
+              "fact-my7r0ih0-118"
+            ]
+          }
+        ],
+        "certifications": [],
+        "projects": [],
+        "facts": [
+          {
+            "id": "fact-my7r0ih0-83",
+            "category": "contact",
+            "text": "Elena Rostova",
+            "source": "cv-contact",
+            "sourceDetail": "CV Header",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-84",
+            "category": "summary",
+            "text": "Backend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.",
+            "source": "cv-summary",
+            "sourceDetail": "CV Summary",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-85",
+            "category": "skill",
+            "text": "Python",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-86",
+            "category": "skill",
+            "text": "FastAPI",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-87",
+            "category": "skill",
+            "text": "REST APIs",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-88",
+            "category": "skill",
+            "text": "PostgreSQL",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-89",
+            "category": "skill",
+            "text": "Redis",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-90",
+            "category": "skill",
+            "text": "AWS",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-91",
+            "category": "skill",
+            "text": "Docker",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-92",
+            "category": "skill",
+            "text": "Kubernetes",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-93",
+            "category": "skill",
+            "text": "Terraform",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-94",
+            "category": "skill",
+            "text": "CI/CD",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-95",
+            "category": "skill",
+            "text": "GitHub Actions",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-96",
+            "category": "skill",
+            "text": "OpenTelemetry",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-97",
+            "category": "skill",
+            "text": "pytest",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-98",
+            "category": "skill",
+            "text": "System Design",
+            "source": "cv-skills",
+            "sourceDetail": "CV Skills section",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-99",
+            "category": "skill",
+            "text": "SQL",
+            "source": "cv-experience",
+            "sourceDetail": "Mentioned in CV text",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-100",
+            "category": "skill",
+            "text": "Microservices",
+            "source": "cv-experience",
+            "sourceDetail": "Mentioned in CV text",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-101",
+            "category": "skill",
+            "text": "ETL",
+            "source": "cv-experience",
+            "sourceDetail": "Mentioned in CV text",
+            "verified": true
+          },
+          {
+            "id": "fact-my7r0ih0-102",
+            "category": "title",
+            "text": "Senior Software Engineer at Meridian Labs (Mar 2022 – Present)",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7r0ih0-104",
+            "category": "experience",
+            "text": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7r0ih0-106",
+            "category": "experience",
+            "text": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7r0ih0-108",
+            "category": "experience",
+            "text": "Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7r0ih0-110",
+            "category": "experience",
+            "text": "Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Meridian Labs",
+            "verified": true,
+            "employer": "Meridian Labs",
+            "role": "Senior Software Engineer",
+            "dateRange": "Mar 2022 – Present"
+          },
+          {
+            "id": "fact-my7r0ih0-112",
+            "category": "title",
+            "text": "Software Engineer at Harbor Data Co (Jan 2020 – Feb 2022)",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Harbor Data Co",
+            "verified": true,
+            "employer": "Harbor Data Co",
+            "role": "Software Engineer",
+            "dateRange": "Jan 2020 – Feb 2022"
+          },
+          {
+            "id": "fact-my7r0ih0-114",
+            "category": "experience",
+            "text": "Built ETL pipelines in Python and SQL processing 4M nightly records.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Harbor Data Co",
+            "verified": true,
+            "employer": "Harbor Data Co",
+            "role": "Software Engineer",
+            "dateRange": "Jan 2020 – Feb 2022"
+          },
+          {
+            "id": "fact-my7r0ih0-116",
+            "category": "experience",
+            "text": "Mentored 2 junior engineers during onboarding and code reviews.",
+            "source": "cv-experience",
+            "sourceDetail": "CV Experience: Harbor Data Co",
+            "verified": true,
+            "employer": "Harbor Data Co",
+            "role": "Software Engineer",
+            "dateRange": "Jan 2020 – Feb 2022"
+          },
+          {
+            "id": "fact-my7r0ih0-118",
+            "category": "education",
+            "text": "B.S. in Computer Science, University of Texas at Austin (2019)",
+            "source": "cv-education",
+            "sourceDetail": "CV Education",
+            "verified": true
+          }
+        ],
+        "contradictions": [],
+        "originalPageEstimate": 1,
+        "wasTwoColumnOrTable": false,
+        "isLinkedInExport": false,
+        "originalRawText": "Elena Rostova\nSenior Backend Software Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nBackend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.\n\nSkills\nPython, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, Terraform, pytest, GitHub Actions, CI/CD, System Design, REST APIs, Redis, OpenTelemetry\n\nExperience\nSenior Software Engineer | Meridian Labs | Mar 2022 - Present\n- Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n- Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.\n- Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.\n- Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Built ETL pipelines in Python and SQL processing 4M nightly records.\n- Mentored 2 junior engineers during onboarding and code reviews.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019"
+      },
+      "gapAnalysis": {
+        "matched": [
+          {
+            "skill": "Python",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Python)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Python)"
+          },
+          {
+            "skill": "FastAPI",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (FastAPI)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (FastAPI)"
+          },
+          {
+            "skill": "REST APIs",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (REST APIs)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (REST APIs)"
+          },
+          {
+            "skill": "PostgreSQL",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (PostgreSQL)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (PostgreSQL)"
+          },
+          {
+            "skill": "AWS",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (AWS)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (AWS)"
+          },
+          {
+            "skill": "Docker",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Docker)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Docker)"
+          },
+          {
+            "skill": "Kubernetes",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Kubernetes)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Kubernetes)"
+          },
+          {
+            "skill": "Terraform",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Terraform)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Terraform)"
+          },
+          {
+            "skill": "CI/CD",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (CI/CD)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (CI/CD)"
+          },
+          {
+            "skill": "GitHub Actions",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (GitHub Actions)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (GitHub Actions)"
+          },
+          {
+            "skill": "pytest",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (pytest)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (pytest)"
+          },
+          {
+            "skill": "System Design",
+            "priority": "must-have",
+            "status": "matched",
+            "evidence": "Listed in skills (System Design)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (System Design)"
+          },
+          {
+            "skill": "Redis",
+            "priority": "nice-to-have",
+            "status": "matched",
+            "evidence": "Listed in skills (Redis)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (Redis)"
+          },
+          {
+            "skill": "OpenTelemetry",
+            "priority": "nice-to-have",
+            "status": "matched",
+            "evidence": "Listed in skills (OpenTelemetry)",
+            "plausibleToAsk": false,
+            "reason": "Listed in skills (OpenTelemetry)"
+          }
+        ],
+        "transferable": [],
+        "missing": [
+          {
+            "skill": "TypeScript",
+            "priority": "nice-to-have",
+            "status": "missing",
+            "plausibleToAsk": false,
+            "reason": "Not found in your CV. Will be omitted per the Golden Rule unless you confirm real experience."
+          }
+        ],
+        "plausibleQuestionsCount": 0,
+        "fitLevel": "strong",
+        "honestAssessment": "Strong baseline alignment: 12 of 12 must-have requirements are already verified in your CV."
+      },
+      "interviewPlan": [],
+      "questionsAskedCount": 0,
+      "maxQuestions": 5,
+      "messages": [],
+      "atsBefore": {
+        "score": 97,
+        "breakdown": {
+          "keywordCoverage": 42,
+          "mustHaveMatch": 25,
+          "sectionStructure": 15,
+          "lengthAndDensity": 10,
+          "dateAndFormatConsistency": 5
+        },
+        "matchedKeywords": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design",
+          "Redis",
+          "OpenTelemetry"
+        ],
+        "missingKeywords": [
+          "TypeScript"
+        ],
+        "transferableKeywords": [],
+        "estimatedPages": 1,
+        "warnings": [],
+        "fitLevel": "strong",
+        "honestFitNote": "Strong match: candidate directly satisfies 12 of 12 core requirements based on verified facts."
+      },
+      "guardrailEvents": [],
+      "trace": [
+        {
+          "id": "tr-grd-my7r0igw-84w",
+          "agent": "Guardrails",
+          "action": "Validate job description",
+          "decision": "JD authenticated and sanitized.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.336Z"
+        },
+        {
+          "id": "tr-grd-my7r0igw-83z",
+          "agent": "Guardrails",
+          "action": "Validate uploaded CV",
+          "decision": "CV validated and sanitized.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.336Z"
+        },
+        {
+          "id": "tr-job-my7r0ih0",
+          "agent": "JobAnalyzer",
+          "action": "Analyze target job description",
+          "decision": "Extracted \"Senior Backend Engineer\" (senior) · 12 must-have · 3 nice-to-have · 24 noise terms filtered.",
+          "status": "ok",
+          "latencyMs": 3.5,
+          "inputTokens": 160,
+          "outputTokens": 1245,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.340Z"
+        },
+        {
+          "id": "tr-parse-my7r0ih0",
+          "agent": "DocumentParser",
+          "action": "Parse uploaded CV into structured profile",
+          "decision": "Extracted 2 role(s), 17 skill(s), 28 provenance-tagged facts.",
+          "status": "ok",
+          "latencyMs": 4.45,
+          "inputTokens": 277,
+          "outputTokens": 504,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.340Z"
+        },
+        {
+          "id": "tr-gap-my7r0ih1",
+          "agent": "GapAnalyst",
+          "action": "Compare CV facts against JobProfile",
+          "decision": "STRONG fit · 14 matched · 0 transferable · 1 missing (0 plausible gap question(s)).",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 85,
+          "outputTokens": 686,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.341Z"
+        },
+        {
+          "id": "tr-ats-my7r0ih1",
+          "agent": "ATSScorer",
+          "action": "Score baseline ATS fit",
+          "decision": "Score 97/100 · STRONG FIT · 14/15 keywords matched.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 320,
+          "outputTokens": 136,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.341Z"
+        },
+        {
+          "id": "tr-int-planb-my7r0ih1",
+          "agent": "FactGatherer",
+          "action": "Plan Path B gap interview",
+          "decision": "No plausible gap questions needed; ready for Profile Review.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 686,
+          "outputTokens": 1,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.341Z"
+        },
+        {
+          "id": "tr-wr-my7r0ih3",
+          "agent": "CVWriter",
+          "action": "Draft tailored CV (modern-linear)",
+          "decision": "Drafted 1-page ATS-safe single-column CV · 17 verified skills · 2 roles · 3 change log entries.",
+          "status": "ok",
+          "latencyMs": 1.27,
+          "inputTokens": 1519,
+          "outputTokens": 279,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.343Z"
+        },
+        {
+          "id": "tr-fc-my7r0ihd",
+          "agent": "FactChecker",
+          "action": "Independent claim audit (pass 1/3)",
+          "decision": "PASS · All 7 claims verified · 100% fact preservation · 0.0% fabrication.",
+          "status": "ok",
+          "latencyMs": 9.64,
+          "inputTokens": 559,
+          "outputTokens": 224,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.353Z"
+        },
+        {
+          "id": "tr-ats-my7r0ihe",
+          "agent": "ATSScorer",
+          "action": "Score optimized CV (before vs after)",
+          "decision": "Score 97/100 (97 → 97) · STRONG FIT · 14/15 keywords matched.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 322,
+          "outputTokens": 140,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.354Z"
+        },
+        {
+          "id": "tr-cl-my7r0ihe",
+          "agent": "CoverLetterAgent",
+          "action": "Draft tailored 3-paragraph cover letter",
+          "decision": "Drafted 3-paragraph letter using only verified facts (pending Fact-Checker audit).",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 167,
+          "outputTokens": 188,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.354Z"
+        },
+        {
+          "id": "tr-fc-cl-my7r0ihh",
+          "agent": "FactChecker",
+          "action": "Verify cover letter claims",
+          "decision": "Pruned 1 unsupported cover letter sentence(s).",
+          "status": "warning",
+          "latencyMs": 2.45,
+          "inputTokens": 188,
+          "outputTokens": 144,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:26.357Z"
+        },
+        {
+          "id": "tr-fc-my7r0lm6",
+          "agent": "FactChecker",
+          "action": "Verify inline CV edit",
+          "decision": "PASS · All 7 claims verified · 100% fact preservation · 0.0% fabrication.",
+          "status": "ok",
+          "latencyMs": 2.52,
+          "inputTokens": 556,
+          "outputTokens": 224,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:30.414Z"
+        },
+        {
+          "id": "tr-ats-my7r0lm6",
+          "agent": "ATSScorer",
+          "action": "Re-score ATS after inline edit",
+          "decision": "Score 97/100 (97 → 97) · STRONG FIT · 14/15 keywords matched.",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 319,
+          "outputTokens": 140,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-28T20:47:30.414Z"
+        },
+        {
+          "id": "tr-cl-edit-mybv6qto",
+          "agent": "FactChecker",
+          "action": "Verify inline cover letter edit",
+          "decision": "PASS · All 6 cover letter sentence(s) verified (87 body words).",
+          "status": "ok",
+          "latencyMs": 1,
+          "inputTokens": 189,
+          "outputTokens": 144,
+          "costUsd": 0,
+          "engine": "deterministic-local",
+          "timestamp": "2026-12-31T17:55:20.268Z"
+        }
+      ],
+      "cvDraft": {
+        "templateId": "modern-linear",
+        "fullName": "Elena Rostova",
+        "contactLine": "elena.rostova@example.com",
+        "headline": "Senior Software Engineer",
+        "summary": "Senior Software Engineer with verified Python, FastAPI, PostgreSQL, and AWS experience at Meridian Labs.",
+        "sectionOrder": [
+          "SUMMARY",
+          "EXPERIENCE",
+          "SKILLS",
+          "PROJECTS",
+          "EDUCATION",
+          "CERTIFICATIONS"
+        ],
+        "skills": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design",
+          "Redis",
+          "OpenTelemetry",
+          "SQL",
+          "Microservices",
+          "ETL"
+        ],
+        "experiences": [
+          {
+            "id": "exp-my7r0ih0-103",
+            "employer": "Meridian Labs",
+            "title": "Senior Software Engineer",
+            "startDate": "Mar 2022",
+            "endDate": "Present",
+            "bullets": [
+              {
+                "id": "bul-my7r0ih0-107",
+                "text": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-106"
+                ]
+              },
+              {
+                "id": "bul-my7r0ih0-105",
+                "text": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-104"
+                ]
+              },
+              {
+                "id": "bul-my7r0ih0-109",
+                "text": "Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-108"
+                ]
+              },
+              {
+                "id": "bul-my7r0ih0-111",
+                "text": "Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-110"
+                ]
+              }
+            ],
+            "sourceSection": "CV Experience"
+          },
+          {
+            "id": "exp-my7r0ih0-113",
+            "employer": "Harbor Data Co",
+            "title": "Software Engineer",
+            "startDate": "Jan 2020",
+            "endDate": "Feb 2022",
+            "bullets": [
+              {
+                "id": "bul-my7r0ih0-115",
+                "text": "Built ETL pipelines in Python and SQL processing 4M nightly records.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-114"
+                ]
+              },
+              {
+                "id": "bul-my7r0ih0-117",
+                "text": "Mentored 2 junior engineers during onboarding and code reviews.",
+                "sourceFactIds": [
+                  "fact-my7r0ih0-116"
+                ]
+              }
+            ],
+            "sourceSection": "CV Experience"
+          }
+        ],
+        "projects": [],
+        "education": [
+          {
+            "id": "edu-my7r0ih0-119",
+            "degree": "B.S. in Computer Science",
+            "institution": "University of Texas at Austin",
+            "year": "2019",
+            "sourceFactIds": [
+              "fact-my7r0ih0-118"
+            ]
+          }
+        ],
+        "certifications": [],
+        "changeLog": [
+          {
+            "id": "chg-my7r0lm4-122",
+            "section": "SUMMARY",
+            "action": "reworded",
+            "before": "Senior Software Engineer with verified experience at Meridian Labs using Python, FastAPI, REST APIs, PostgreSQ",
+            "after": "Senior Software Engineer with verified Python, FastAPI, PostgreSQL, and AWS experience at Meridian Labs.",
+            "reason": "Inline summary edit verified against CandidateProfile source facts."
+          },
+          {
+            "id": "chg-order-my7r0ih2",
+            "section": "Layout",
+            "action": "reordered",
+            "before": "Original upload order",
+            "after": "SUMMARY → EXPERIENCE → SKILLS → PROJECTS → EDUCATION",
+            "reason": "Ordered sections for modern-linear template and Senior Backend Engineer ATS readability (single column)."
+          },
+          {
+            "id": "chg-reord-exp-my7r0ih0-103",
+            "section": "EXPERIENCE (Meridian Labs)",
+            "action": "emphasized",
+            "before": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 d",
+            "after": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terra",
+            "reason": "Promoted most JD-relevant verified achievement to the top of Meridian Labs."
+          },
+          {
+            "id": "chg-sum-my7r0ih3",
+            "section": "SUMMARY",
+            "action": "reworded",
+            "before": "Backend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services f",
+            "after": "Senior Software Engineer with verified experience at Meridian Labs using Python, FastAPI, REST APIs, PostgreSQ",
+            "reason": "Aligned summary wording to highlight verified JD-matching skills without adding new claims."
+          }
+        ],
+        "plainText": "ELENA ROSTOVA\nSenior Software Engineer\nelena.rostova@example.com\n\nSUMMARY\nSenior Software Engineer with verified Python, FastAPI, PostgreSQL, and AWS experience at Meridian Labs.\n\nEXPERIENCE\nSenior Software Engineer | Meridian Labs | Mar 2022 - Present\n- Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.\n- Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n- Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.\n- Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Built ETL pipelines in Python and SQL processing 4M nightly records.\n- Mentored 2 junior engineers during onboarding and code reviews.\n\nSKILLS\nPython | FastAPI | REST APIs | PostgreSQL | AWS | Docker | Kubernetes | Terraform | CI/CD | GitHub Actions | pytest | System Design | Redis | OpenTelemetry | SQL | Microservices | ETL\n\nEDUCATION\nB.S. in Computer Science | University of Texas at Austin | 2019",
+        "estimatedPages": 1
+      },
+      "factCheckReport": {
+        "totalClaims": 7,
+        "verifiedCount": 7,
+        "rejectedCount": 0,
+        "removedCount": 0,
+        "rewriteAttemptsUsed": 1,
+        "maxRetriesAllowed": 3,
+        "fabricationRate": 0,
+        "factPreservationScore": 100,
+        "passed": true,
+        "verdicts": [
+          {
+            "id": "vc-my7r0lm4-ea4g",
+            "section": "summary",
+            "claimText": "Senior Software Engineer with verified Python, FastAPI, PostgreSQL, and AWS experience at Meridian Labs.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7r0ih0-83",
+              "fact-my7r0ih0-84",
+              "fact-my7r0ih0-85",
+              "fact-my7r0ih0-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (88% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7r0lm5-3upp",
+            "section": "experience:Meridian Labs",
+            "claimText": "Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7r0ih0-83",
+              "fact-my7r0ih0-84",
+              "fact-my7r0ih0-85",
+              "fact-my7r0ih0-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7r0lm5-kc9p",
+            "section": "experience:Meridian Labs",
+            "claimText": "Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7r0ih0-83",
+              "fact-my7r0ih0-84",
+              "fact-my7r0ih0-85",
+              "fact-my7r0ih0-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7r0lm5-0f5g",
+            "section": "experience:Meridian Labs",
+            "claimText": "Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7r0ih0-83",
+              "fact-my7r0ih0-84",
+              "fact-my7r0ih0-85",
+              "fact-my7r0ih0-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7r0lm5-b3ob",
+            "section": "experience:Meridian Labs",
+            "claimText": "Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7r0ih0-83",
+              "fact-my7r0ih0-84",
+              "fact-my7r0ih0-85",
+              "fact-my7r0ih0-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7r0lm6-yj5h",
+            "section": "experience:Harbor Data Co",
+            "claimText": "Built ETL pipelines in Python and SQL processing 4M nightly records.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7r0ih0-83",
+              "fact-my7r0ih0-84",
+              "fact-my7r0ih0-85",
+              "fact-my7r0ih0-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-my7r0lm6-g35t",
+            "section": "experience:Harbor Data Co",
+            "claimText": "Mentored 2 junior engineers during onboarding and code reviews.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7r0ih0-83",
+              "fact-my7r0ih0-84",
+              "fact-my7r0ih0-85",
+              "fact-my7r0ih0-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (100% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          }
+        ]
+      },
+      "atsAfter": {
+        "score": 97,
+        "beforeScore": 97,
+        "breakdown": {
+          "keywordCoverage": 42,
+          "mustHaveMatch": 25,
+          "sectionStructure": 15,
+          "lengthAndDensity": 10,
+          "dateAndFormatConsistency": 5
+        },
+        "matchedKeywords": [
+          "Python",
+          "FastAPI",
+          "REST APIs",
+          "PostgreSQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "GitHub Actions",
+          "pytest",
+          "System Design",
+          "Redis",
+          "OpenTelemetry"
+        ],
+        "missingKeywords": [
+          "TypeScript"
+        ],
+        "transferableKeywords": [],
+        "estimatedPages": 1,
+        "warnings": [],
+        "fitLevel": "strong",
+        "honestFitNote": "Strong match: candidate directly satisfies 12 of 12 core requirements based on verified facts."
+      },
+      "coverLetter": {
+        "subject": "Application for Senior Backend Engineer — Elena Rostova",
+        "greeting": "Dear Hiring Team at Northstar Cloud Systems,",
+        "paragraphs": [
+          "I am writing to express my interest in the Senior Backend Engineer position at Northstar Cloud Systems. My verified experience includes Python, FastAPI, REST APIs, and PostgreSQL.",
+          "Most recently, as Senior Software Engineer at Meridian Labs (Mar 2022 to Present), I contributed directly to hands-on delivery. In particular: Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+          "I would welcome the opportunity to discuss how my verified experience can support Northstar Cloud Systems. Thank you for your time and consideration."
+        ],
+        "signOff": "Sincerely,\nElena Rostova\nelena.rostova@example.com",
+        "plainText": "Application for Senior Backend Engineer — Elena Rostova\n\nDear Hiring Team at Northstar Cloud Systems,\n\nI am writing to express my interest in the Senior Backend Engineer position at Northstar Cloud Systems. My verified experience includes Python, FastAPI, REST APIs, and PostgreSQL.\n\nMost recently, as Senior Software Engineer at Meridian Labs (Mar 2022 to Present), I contributed directly to hands-on delivery. In particular: Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n\nI would welcome the opportunity to discuss how my verified experience can support Northstar Cloud Systems. Thank you for your time and consideration.\n\nSincerely,\nElena Rostova\nelena.rostova@example.com",
+        "factCheckPassed": true,
+        "verdicts": [
+          {
+            "id": "vc-cl-mybv6qtl-0",
+            "section": "cover-letter",
+            "claimText": "I am writing to express my interest in the Senior Backend Engineer position at Northstar Cloud Systems.",
+            "verdict": "verified",
+            "matchedFactIds": [],
+            "reason": "Courtesy statement contains no factual metrics or technical skills.",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-mybv6qtm-jztr",
+            "section": "cover-letter:p1",
+            "claimText": "My verified experience includes Python, FastAPI, REST APIs, and PostgreSQL.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7r0ih0-83",
+              "fact-my7r0ih0-84",
+              "fact-my7r0ih0-85",
+              "fact-my7r0ih0-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (67% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-cl-mybv6qtn-2",
+            "section": "cover-letter",
+            "claimText": "Most recently, as Senior Software Engineer at Meridian Labs (Mar 2022 to Present), I contributed directly to hands-on delivery.",
+            "verdict": "verified",
+            "matchedFactIds": [],
+            "reason": "Courtesy statement contains no factual metrics or technical skills.",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-mybv6qtn-zgmn",
+            "section": "cover-letter:p2",
+            "claimText": "In particular: Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.",
+            "verdict": "verified",
+            "matchedFactIds": [
+              "fact-my7r0ih0-83",
+              "fact-my7r0ih0-84",
+              "fact-my7r0ih0-85",
+              "fact-my7r0ih0-86"
+            ],
+            "matchedSourceSnippet": "CV Header",
+            "reason": "Grounded in source facts (94% lexical + 100% metric/skill match).",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-cl-mybv6qto-4",
+            "section": "cover-letter",
+            "claimText": "I would welcome the opportunity to discuss how my verified experience can support Northstar Cloud Systems.",
+            "verdict": "verified",
+            "matchedFactIds": [],
+            "reason": "Courtesy statement contains no factual metrics or technical skills.",
+            "retryAttempt": 1
+          },
+          {
+            "id": "vc-cl-mybv6qto-5",
+            "section": "cover-letter",
+            "claimText": "Thank you for your time and consideration.",
+            "verdict": "verified",
+            "matchedFactIds": [],
+            "reason": "Courtesy statement contains no factual metrics or technical skills.",
+            "retryAttempt": 1
+          }
+        ]
+      },
+      "applicationStage": "applied",
+      "applicationNote": "Referred by Jordan — recruiter screen Friday.",
+      "appliedDate": "2026-12-31"
     }
   },
-  "batchScans": {},
+  "batchScans": {
+    "bat-my7pir06-82": {
+      "id": "bat-my7pir06-82",
+      "ownerId": "anonymous",
+      "title": "Senior Backend Engineer — 3 Variant Comparison",
+      "createdAt": "2026-12-28T20:05:37.974Z",
+      "roleTitle": "Senior Backend Engineer",
+      "company": "Northstar Cloud Systems",
+      "seniority": "senior",
+      "jobDescriptionRaw": "Senior Backend Engineer\nCompany: Northstar Cloud Systems\nLocation: Remote\n\nAbout the Role\nWe are seeking a Senior Backend Engineer with 4+ years of experience building scalable REST APIs, distributed services, and reliable data pipelines.\n\nMust Have Requirements\n- Strong production experience with Python, FastAPI, and PostgreSQL\n- Containerization and orchestration with Docker and Kubernetes\n- Cloud deployment on AWS with Terraform infrastructure as code\n- Automated testing (pytest) and CI/CD pipelines (GitHub Actions)\n- System Design and REST APIs experience\n\nNice to Have\n- Redis caching, OpenTelemetry observability, or TypeScript",
+      "jobInjectionWarnings": [],
+      "mustHaveCount": 12,
+      "niceToHaveCount": 3,
+      "variantCount": 3,
+      "topVariantLabel": "Variant A — Tailored Cloud Backend",
+      "topScore": 97,
+      "averageScore": 63,
+      "scoreSpread": 67,
+      "totalLatencyMs": 34.39,
+      "costUsd": 0,
+      "variants": [
+        {
+          "id": "sample-0-my7pipuo",
+          "label": "Variant A — Tailored Cloud Backend",
+          "sourceType": "sample",
+          "fileName": "elena_cloud_tailored.txt",
+          "wordCount": 161,
+          "wasTwoColumnOrTable": false,
+          "hasMixedDates": false,
+          "injectionWarnings": [],
+          "sanitizedCvText": "Elena Rostova\nSenior Backend Software Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nBackend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.\n\nSkills\nPython, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, Terraform, pytest, GitHub Actions, CI/CD, System Design, REST APIs, Redis, OpenTelemetry\n\nExperience\nSenior Software Engineer | Meridian Labs | Mar 2022 - Present\n- Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n- Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.\n- Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.\n- Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Built ETL pipelines in Python and SQL processing 4M nightly records.\n- Mentored 2 junior engineers during onboarding and code reviews.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019",
+          "report": {
+            "score": 97,
+            "breakdown": {
+              "keywordCoverage": 42,
+              "mustHaveMatch": 25,
+              "sectionStructure": 15,
+              "lengthAndDensity": 10,
+              "dateAndFormatConsistency": 5
+            },
+            "matchedKeywords": [
+              "Python",
+              "FastAPI",
+              "REST APIs",
+              "PostgreSQL",
+              "AWS",
+              "Docker",
+              "Kubernetes",
+              "Terraform",
+              "CI/CD",
+              "GitHub Actions",
+              "pytest",
+              "System Design",
+              "Redis",
+              "OpenTelemetry"
+            ],
+            "missingKeywords": [
+              "TypeScript"
+            ],
+            "transferableKeywords": [],
+            "estimatedPages": 1,
+            "warnings": [],
+            "fitLevel": "strong",
+            "honestFitNote": "Strong match: candidate directly satisfies 12 of 12 core requirements based on verified facts."
+          },
+          "rank": 1,
+          "deltaFromTop": 0
+        },
+        {
+          "id": "sample-1-my7pipuo",
+          "label": "Variant B — Generalist Python CV",
+          "sourceType": "sample",
+          "fileName": "elena_generalist_python.txt",
+          "wordCount": 132,
+          "wasTwoColumnOrTable": false,
+          "hasMixedDates": true,
+          "injectionWarnings": [],
+          "sanitizedCvText": "Elena Rostova\nSoftware Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nSoftware engineer with 5 years of experience shipping web applications and relational databases.\n\nSkills\nPython, Django, Flask, PostgreSQL, SQL, Docker, AWS, Git, REST APIs, pytest, Linux, Agile\n\nExperience\nSenior Software Engineer | Meridian Labs | 03/2022 - Present\n- Built customer billing web services in Python and PostgreSQL handling 180,000 daily requests.\n- Containerized 6 legacy Flask services with Docker and deployed to AWS ECS.\n- Wrote automated test suites in pytest reaching 91% code coverage.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Developed internal ETL pipelines in Python and SQL processing 4M records per night.\n- Collaborated with frontend engineers in Agile sprints.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019",
+          "report": {
+            "score": 62,
+            "breakdown": {
+              "keywordCoverage": 23,
+              "mustHaveMatch": 16,
+              "sectionStructure": 15,
+              "lengthAndDensity": 6,
+              "dateAndFormatConsistency": 2
+            },
+            "matchedKeywords": [
+              "Python",
+              "REST APIs",
+              "PostgreSQL",
+              "AWS",
+              "Docker",
+              "pytest"
+            ],
+            "missingKeywords": [
+              "GitHub Actions",
+              "TypeScript",
+              "Redis",
+              "OpenTelemetry"
+            ],
+            "transferableKeywords": [
+              "FastAPI",
+              "Kubernetes",
+              "Terraform",
+              "CI/CD",
+              "System Design"
+            ],
+            "estimatedPages": 1,
+            "warnings": [
+              "CV is brief. Adding verified project or experience details will strengthen competitiveness.",
+              "Mixed date formats detected (e.g., MM/YYYY alongside MMM YYYY)."
+            ],
+            "fitLevel": "moderate",
+            "honestFitNote": "Moderate match: candidate covers 6 of 12 core requirements (5 transferable). Highlighted verified strengths honestly."
+          },
+          "rank": 2,
+          "deltaFromTop": -35
+        },
+        {
+          "id": "sample-2-my7pipuo",
+          "label": "Variant C — Condensed Early-Career Draft",
+          "sourceType": "sample",
+          "fileName": "alex_early_career.txt",
+          "wordCount": 43,
+          "wasTwoColumnOrTable": false,
+          "hasMixedDates": false,
+          "injectionWarnings": [
+            "Neutralized suspected prompt injection (instruction-override) inside uploaded CV."
+          ],
+          "sanitizedCvText": "Alex Rivera\nJunior Developer\nRemote | alex.rivera@example.com\n\nSkills\nPython, SQL, Git, HTML, CSS\n\nExperience\nSoftware Intern | BrightApps | Jun 2023 - Aug 2023\n- Assisted with basic Python scripts and database queries.\n\nEducation\nB.S. in Information Systems | State University | 2024",
+          "report": {
+            "score": 30,
+            "breakdown": {
+              "keywordCoverage": 5,
+              "mustHaveMatch": 3,
+              "sectionStructure": 11,
+              "lengthAndDensity": 6,
+              "dateAndFormatConsistency": 5
+            },
+            "matchedKeywords": [
+              "Python"
+            ],
+            "missingKeywords": [
+              "REST APIs",
+              "AWS",
+              "Docker",
+              "Kubernetes",
+              "Terraform",
+              "CI/CD",
+              "GitHub Actions",
+              "pytest",
+              "System Design",
+              "TypeScript",
+              "Redis",
+              "OpenTelemetry"
+            ],
+            "transferableKeywords": [
+              "FastAPI",
+              "PostgreSQL"
+            ],
+            "estimatedPages": 1,
+            "warnings": [
+              "CV is brief. Adding verified project or experience details will strengthen competitiveness."
+            ],
+            "fitLevel": "partial",
+            "honestFitNote": "Partial match: candidate directly meets 1 of 12 must-have requirements. Missing skills were NOT invented; transferable experience is surfaced honestly."
+          },
+          "rank": 3,
+          "deltaFromTop": -67
+        }
+      ],
+      "keywordMatrix": [
+        {
+          "keyword": "Python",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "matched",
+            "sample-2-my7pipuo": "matched"
+          }
+        },
+        {
+          "keyword": "FastAPI",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "transferable",
+            "sample-2-my7pipuo": "transferable"
+          }
+        },
+        {
+          "keyword": "REST APIs",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "matched",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "PostgreSQL",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "matched",
+            "sample-2-my7pipuo": "transferable"
+          }
+        },
+        {
+          "keyword": "AWS",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "matched",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "Docker",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "matched",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "Kubernetes",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "transferable",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "Terraform",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "transferable",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "CI/CD",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "transferable",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "GitHub Actions",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "missing",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "pytest",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "matched",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "System Design",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "transferable",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "TypeScript",
+          "priority": "nice-to-have",
+          "statuses": {
+            "sample-0-my7pipuo": "missing",
+            "sample-1-my7pipuo": "missing",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "Redis",
+          "priority": "nice-to-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "missing",
+            "sample-2-my7pipuo": "missing"
+          }
+        },
+        {
+          "keyword": "OpenTelemetry",
+          "priority": "nice-to-have",
+          "statuses": {
+            "sample-0-my7pipuo": "matched",
+            "sample-1-my7pipuo": "missing",
+            "sample-2-my7pipuo": "missing"
+          }
+        }
+      ],
+      "filteredNoiseKeywords": [
+        {
+          "term": "backend",
+          "category": "title-word",
+          "reason": "Generic job title or seniority word \"backend\" excluded from skill matching."
+        },
+        {
+          "term": "engineer",
+          "category": "title-word",
+          "reason": "Generic job title or seniority word \"engineer\" excluded from skill matching."
+        },
+        {
+          "term": "senior",
+          "category": "title-word",
+          "reason": "Generic job title or seniority word \"senior\" excluded from skill matching."
+        },
+        {
+          "term": "reliable",
+          "category": "filler-adjective",
+          "reason": "Filler adjective \"reliable\" describes tone or style rather than a verifiable requirement."
+        },
+        {
+          "term": "scalable",
+          "category": "filler-adjective",
+          "reason": "Filler adjective \"scalable\" describes tone or style rather than a verifiable requirement."
+        },
+        {
+          "term": "strong",
+          "category": "filler-adjective",
+          "reason": "Filler adjective \"strong\" describes tone or style rather than a verifiable requirement."
+        },
+        {
+          "term": "experience",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"experience\" excluded for sharper signal."
+        },
+        {
+          "term": "cloud",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"cloud\" excluded for sharper signal."
+        },
+        {
+          "term": "pipelines",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"pipelines\" excluded for sharper signal."
+        },
+        {
+          "term": "automated",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"automated\" excluded for sharper signal."
+        },
+        {
+          "term": "building",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"building\" excluded for sharper signal."
+        },
+        {
+          "term": "caching",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"caching\" excluded for sharper signal."
+        },
+        {
+          "term": "code",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"code\" excluded for sharper signal."
+        },
+        {
+          "term": "company",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"company\" excluded for sharper signal."
+        },
+        {
+          "term": "containerization",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"containerization\" excluded for sharper signal."
+        },
+        {
+          "term": "data",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"data\" excluded for sharper signal."
+        },
+        {
+          "term": "deployment",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"deployment\" excluded for sharper signal."
+        },
+        {
+          "term": "distributed",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"distributed\" excluded for sharper signal."
+        },
+        {
+          "term": "infrastructure",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"infrastructure\" excluded for sharper signal."
+        },
+        {
+          "term": "location",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"location\" excluded for sharper signal."
+        },
+        {
+          "term": "Northstar",
+          "category": "company-context",
+          "reason": "Employer name token from \"Northstar Cloud Systems\" excluded from ATS keyword matching."
+        },
+        {
+          "term": "REST",
+          "category": "duplicate-subtoken",
+          "reason": "Already covered by kept multi-word skill \"REST APIs\" to avoid double-counting."
+        },
+        {
+          "term": "Actions",
+          "category": "duplicate-subtoken",
+          "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+        },
+        {
+          "term": "GitHub",
+          "category": "duplicate-subtoken",
+          "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+        }
+      ]
+    },
+    "bat-my7pksot-82": {
+      "id": "bat-my7pksot-82",
+      "ownerId": "anonymous",
+      "title": "Senior Backend Engineer — 3 Variant Comparison",
+      "createdAt": "2026-12-28T20:07:13.469Z",
+      "roleTitle": "Senior Backend Engineer",
+      "company": "Northstar Cloud Systems",
+      "seniority": "senior",
+      "jobDescriptionRaw": "Senior Backend Engineer\nCompany: Northstar Cloud Systems\nLocation: Remote\n\nAbout the Role\nWe are seeking a Senior Backend Engineer with 4+ years of experience building scalable REST APIs, distributed services, and reliable data pipelines.\n\nMust Have Requirements\n- Strong production experience with Python, FastAPI, and PostgreSQL\n- Containerization and orchestration with Docker and Kubernetes\n- Cloud deployment on AWS with Terraform infrastructure as code\n- Automated testing (pytest) and CI/CD pipelines (GitHub Actions)\n- System Design and REST APIs experience\n\nNice to Have\n- Redis caching, OpenTelemetry observability, or TypeScript",
+      "jobInjectionWarnings": [],
+      "mustHaveCount": 12,
+      "niceToHaveCount": 3,
+      "variantCount": 3,
+      "topVariantLabel": "Variant A — Tailored Cloud Backend",
+      "topScore": 97,
+      "averageScore": 63,
+      "scoreSpread": 67,
+      "totalLatencyMs": 39.15,
+      "costUsd": 0,
+      "variants": [
+        {
+          "id": "sample-0-my7pksjh",
+          "label": "Variant A — Tailored Cloud Backend",
+          "sourceType": "sample",
+          "fileName": "elena_cloud_tailored.txt",
+          "wordCount": 161,
+          "wasTwoColumnOrTable": false,
+          "hasMixedDates": false,
+          "injectionWarnings": [],
+          "sanitizedCvText": "Elena Rostova\nSenior Backend Software Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nBackend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.\n\nSkills\nPython, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, Terraform, pytest, GitHub Actions, CI/CD, System Design, REST APIs, Redis, OpenTelemetry\n\nExperience\nSenior Software Engineer | Meridian Labs | Mar 2022 - Present\n- Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n- Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.\n- Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.\n- Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Built ETL pipelines in Python and SQL processing 4M nightly records.\n- Mentored 2 junior engineers during onboarding and code reviews.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019",
+          "report": {
+            "score": 97,
+            "breakdown": {
+              "keywordCoverage": 42,
+              "mustHaveMatch": 25,
+              "sectionStructure": 15,
+              "lengthAndDensity": 10,
+              "dateAndFormatConsistency": 5
+            },
+            "matchedKeywords": [
+              "Python",
+              "FastAPI",
+              "REST APIs",
+              "PostgreSQL",
+              "AWS",
+              "Docker",
+              "Kubernetes",
+              "Terraform",
+              "CI/CD",
+              "GitHub Actions",
+              "pytest",
+              "System Design",
+              "Redis",
+              "OpenTelemetry"
+            ],
+            "missingKeywords": [
+              "TypeScript"
+            ],
+            "transferableKeywords": [],
+            "estimatedPages": 1,
+            "warnings": [],
+            "fitLevel": "strong",
+            "honestFitNote": "Strong match: candidate directly satisfies 12 of 12 core requirements based on verified facts."
+          },
+          "rank": 1,
+          "deltaFromTop": 0
+        },
+        {
+          "id": "sample-1-my7pksjh",
+          "label": "Variant B — Generalist Python CV",
+          "sourceType": "sample",
+          "fileName": "elena_generalist_python.txt",
+          "wordCount": 132,
+          "wasTwoColumnOrTable": false,
+          "hasMixedDates": true,
+          "injectionWarnings": [],
+          "sanitizedCvText": "Elena Rostova\nSoftware Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nSoftware engineer with 5 years of experience shipping web applications and relational databases.\n\nSkills\nPython, Django, Flask, PostgreSQL, SQL, Docker, AWS, Git, REST APIs, pytest, Linux, Agile\n\nExperience\nSenior Software Engineer | Meridian Labs | 03/2022 - Present\n- Built customer billing web services in Python and PostgreSQL handling 180,000 daily requests.\n- Containerized 6 legacy Flask services with Docker and deployed to AWS ECS.\n- Wrote automated test suites in pytest reaching 91% code coverage.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Developed internal ETL pipelines in Python and SQL processing 4M records per night.\n- Collaborated with frontend engineers in Agile sprints.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019",
+          "report": {
+            "score": 62,
+            "breakdown": {
+              "keywordCoverage": 23,
+              "mustHaveMatch": 16,
+              "sectionStructure": 15,
+              "lengthAndDensity": 6,
+              "dateAndFormatConsistency": 2
+            },
+            "matchedKeywords": [
+              "Python",
+              "REST APIs",
+              "PostgreSQL",
+              "AWS",
+              "Docker",
+              "pytest"
+            ],
+            "missingKeywords": [
+              "GitHub Actions",
+              "TypeScript",
+              "Redis",
+              "OpenTelemetry"
+            ],
+            "transferableKeywords": [
+              "FastAPI",
+              "Kubernetes",
+              "Terraform",
+              "CI/CD",
+              "System Design"
+            ],
+            "estimatedPages": 1,
+            "warnings": [
+              "CV is brief. Adding verified project or experience details will strengthen competitiveness.",
+              "Mixed date formats detected (e.g., MM/YYYY alongside MMM YYYY)."
+            ],
+            "fitLevel": "moderate",
+            "honestFitNote": "Moderate match: candidate covers 6 of 12 core requirements (5 transferable). Highlighted verified strengths honestly."
+          },
+          "rank": 2,
+          "deltaFromTop": -35
+        },
+        {
+          "id": "sample-2-my7pksjh",
+          "label": "Variant C — Condensed Early-Career Draft",
+          "sourceType": "sample",
+          "fileName": "alex_early_career.txt",
+          "wordCount": 43,
+          "wasTwoColumnOrTable": false,
+          "hasMixedDates": false,
+          "injectionWarnings": [
+            "Neutralized suspected prompt injection (instruction-override) inside uploaded CV."
+          ],
+          "sanitizedCvText": "Alex Rivera\nJunior Developer\nRemote | alex.rivera@example.com\n\nSkills\nPython, SQL, Git, HTML, CSS\n\nExperience\nSoftware Intern | BrightApps | Jun 2023 - Aug 2023\n- Assisted with basic Python scripts and database queries.\n\nEducation\nB.S. in Information Systems | State University | 2024",
+          "report": {
+            "score": 30,
+            "breakdown": {
+              "keywordCoverage": 5,
+              "mustHaveMatch": 3,
+              "sectionStructure": 11,
+              "lengthAndDensity": 6,
+              "dateAndFormatConsistency": 5
+            },
+            "matchedKeywords": [
+              "Python"
+            ],
+            "missingKeywords": [
+              "REST APIs",
+              "AWS",
+              "Docker",
+              "Kubernetes",
+              "Terraform",
+              "CI/CD",
+              "GitHub Actions",
+              "pytest",
+              "System Design",
+              "TypeScript",
+              "Redis",
+              "OpenTelemetry"
+            ],
+            "transferableKeywords": [
+              "FastAPI",
+              "PostgreSQL"
+            ],
+            "estimatedPages": 1,
+            "warnings": [
+              "CV is brief. Adding verified project or experience details will strengthen competitiveness."
+            ],
+            "fitLevel": "partial",
+            "honestFitNote": "Partial match: candidate directly meets 1 of 12 must-have requirements. Missing skills were NOT invented; transferable experience is surfaced honestly."
+          },
+          "rank": 3,
+          "deltaFromTop": -67
+        }
+      ],
+      "keywordMatrix": [
+        {
+          "keyword": "Python",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "matched",
+            "sample-2-my7pksjh": "matched"
+          }
+        },
+        {
+          "keyword": "FastAPI",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "transferable",
+            "sample-2-my7pksjh": "transferable"
+          }
+        },
+        {
+          "keyword": "REST APIs",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "matched",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "PostgreSQL",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "matched",
+            "sample-2-my7pksjh": "transferable"
+          }
+        },
+        {
+          "keyword": "AWS",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "matched",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "Docker",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "matched",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "Kubernetes",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "transferable",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "Terraform",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "transferable",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "CI/CD",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "transferable",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "GitHub Actions",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "missing",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "pytest",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "matched",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "System Design",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "transferable",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "TypeScript",
+          "priority": "nice-to-have",
+          "statuses": {
+            "sample-0-my7pksjh": "missing",
+            "sample-1-my7pksjh": "missing",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "Redis",
+          "priority": "nice-to-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "missing",
+            "sample-2-my7pksjh": "missing"
+          }
+        },
+        {
+          "keyword": "OpenTelemetry",
+          "priority": "nice-to-have",
+          "statuses": {
+            "sample-0-my7pksjh": "matched",
+            "sample-1-my7pksjh": "missing",
+            "sample-2-my7pksjh": "missing"
+          }
+        }
+      ],
+      "filteredNoiseKeywords": [
+        {
+          "term": "backend",
+          "category": "title-word",
+          "reason": "Generic job title or seniority word \"backend\" excluded from skill matching."
+        },
+        {
+          "term": "engineer",
+          "category": "title-word",
+          "reason": "Generic job title or seniority word \"engineer\" excluded from skill matching."
+        },
+        {
+          "term": "senior",
+          "category": "title-word",
+          "reason": "Generic job title or seniority word \"senior\" excluded from skill matching."
+        },
+        {
+          "term": "reliable",
+          "category": "filler-adjective",
+          "reason": "Filler adjective \"reliable\" describes tone or style rather than a verifiable requirement."
+        },
+        {
+          "term": "scalable",
+          "category": "filler-adjective",
+          "reason": "Filler adjective \"scalable\" describes tone or style rather than a verifiable requirement."
+        },
+        {
+          "term": "strong",
+          "category": "filler-adjective",
+          "reason": "Filler adjective \"strong\" describes tone or style rather than a verifiable requirement."
+        },
+        {
+          "term": "experience",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"experience\" excluded for sharper signal."
+        },
+        {
+          "term": "cloud",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"cloud\" excluded for sharper signal."
+        },
+        {
+          "term": "pipelines",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"pipelines\" excluded for sharper signal."
+        },
+        {
+          "term": "automated",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"automated\" excluded for sharper signal."
+        },
+        {
+          "term": "building",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"building\" excluded for sharper signal."
+        },
+        {
+          "term": "caching",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"caching\" excluded for sharper signal."
+        },
+        {
+          "term": "code",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"code\" excluded for sharper signal."
+        },
+        {
+          "term": "company",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"company\" excluded for sharper signal."
+        },
+        {
+          "term": "containerization",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"containerization\" excluded for sharper signal."
+        },
+        {
+          "term": "data",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"data\" excluded for sharper signal."
+        },
+        {
+          "term": "deployment",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"deployment\" excluded for sharper signal."
+        },
+        {
+          "term": "distributed",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"distributed\" excluded for sharper signal."
+        },
+        {
+          "term": "infrastructure",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"infrastructure\" excluded for sharper signal."
+        },
+        {
+          "term": "location",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"location\" excluded for sharper signal."
+        },
+        {
+          "term": "Northstar",
+          "category": "company-context",
+          "reason": "Employer name token from \"Northstar Cloud Systems\" excluded from ATS keyword matching."
+        },
+        {
+          "term": "REST",
+          "category": "duplicate-subtoken",
+          "reason": "Already covered by kept multi-word skill \"REST APIs\" to avoid double-counting."
+        },
+        {
+          "term": "Actions",
+          "category": "duplicate-subtoken",
+          "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+        },
+        {
+          "term": "GitHub",
+          "category": "duplicate-subtoken",
+          "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+        }
+      ]
+    },
+    "bat-my7r0i6t-82": {
+      "id": "bat-my7r0i6t-82",
+      "ownerId": "anonymous",
+      "title": "Senior Backend Engineer — 3 Variant Comparison",
+      "createdAt": "2026-12-28T20:47:25.973Z",
+      "roleTitle": "Senior Backend Engineer",
+      "company": "Northstar Cloud Systems",
+      "seniority": "senior",
+      "jobDescriptionRaw": "Senior Backend Engineer\nCompany: Northstar Cloud Systems\nLocation: Remote\n\nAbout the Role\nWe are seeking a Senior Backend Engineer with 4+ years of experience building scalable REST APIs, distributed services, and reliable data pipelines.\n\nMust Have Requirements\n- Strong production experience with Python, FastAPI, and PostgreSQL\n- Containerization and orchestration with Docker and Kubernetes\n- Cloud deployment on AWS with Terraform infrastructure as code\n- Automated testing (pytest) and CI/CD pipelines (GitHub Actions)\n- System Design and REST APIs experience\n\nNice to Have\n- Redis caching, OpenTelemetry observability, or TypeScript",
+      "jobInjectionWarnings": [],
+      "mustHaveCount": 12,
+      "niceToHaveCount": 3,
+      "variantCount": 3,
+      "topVariantLabel": "Variant A — Tailored Cloud Backend",
+      "topScore": 97,
+      "averageScore": 63,
+      "scoreSpread": 67,
+      "totalLatencyMs": 35.47,
+      "costUsd": 0,
+      "variants": [
+        {
+          "id": "sample-0-my7r0hys",
+          "label": "Variant A — Tailored Cloud Backend",
+          "sourceType": "sample",
+          "fileName": "elena_cloud_tailored.txt",
+          "wordCount": 161,
+          "wasTwoColumnOrTable": false,
+          "hasMixedDates": false,
+          "injectionWarnings": [],
+          "sanitizedCvText": "Elena Rostova\nSenior Backend Software Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nBackend engineer with 5 years of experience delivering Python, FastAPI, PostgreSQL, Docker, and AWS services for SaaS platforms.\n\nSkills\nPython, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, Terraform, pytest, GitHub Actions, CI/CD, System Design, REST APIs, Redis, OpenTelemetry\n\nExperience\nSenior Software Engineer | Meridian Labs | Mar 2022 - Present\n- Architected FastAPI and PostgreSQL billing microservices handling 180,000 daily REST API requests with System Design reviews.\n- Managed Docker workloads on Kubernetes clusters deployed to AWS using Terraform modules.\n- Built GitHub Actions CI/CD pipelines executing automated pytest suites with 91% coverage.\n- Added Redis caching and OpenTelemetry tracing, cutting p95 latency by 38%.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Built ETL pipelines in Python and SQL processing 4M nightly records.\n- Mentored 2 junior engineers during onboarding and code reviews.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019",
+          "report": {
+            "score": 97,
+            "breakdown": {
+              "keywordCoverage": 42,
+              "mustHaveMatch": 25,
+              "sectionStructure": 15,
+              "lengthAndDensity": 10,
+              "dateAndFormatConsistency": 5
+            },
+            "matchedKeywords": [
+              "Python",
+              "FastAPI",
+              "REST APIs",
+              "PostgreSQL",
+              "AWS",
+              "Docker",
+              "Kubernetes",
+              "Terraform",
+              "CI/CD",
+              "GitHub Actions",
+              "pytest",
+              "System Design",
+              "Redis",
+              "OpenTelemetry"
+            ],
+            "missingKeywords": [
+              "TypeScript"
+            ],
+            "transferableKeywords": [],
+            "estimatedPages": 1,
+            "warnings": [],
+            "fitLevel": "strong",
+            "honestFitNote": "Strong match: candidate directly satisfies 12 of 12 core requirements based on verified facts."
+          },
+          "rank": 1,
+          "deltaFromTop": 0
+        },
+        {
+          "id": "sample-1-my7r0hys",
+          "label": "Variant B — Generalist Python CV",
+          "sourceType": "sample",
+          "fileName": "elena_generalist_python.txt",
+          "wordCount": 132,
+          "wasTwoColumnOrTable": false,
+          "hasMixedDates": true,
+          "injectionWarnings": [],
+          "sanitizedCvText": "Elena Rostova\nSoftware Engineer\nAustin, TX | elena.rostova@example.com\n\nSummary\nSoftware engineer with 5 years of experience shipping web applications and relational databases.\n\nSkills\nPython, Django, Flask, PostgreSQL, SQL, Docker, AWS, Git, REST APIs, pytest, Linux, Agile\n\nExperience\nSenior Software Engineer | Meridian Labs | 03/2022 - Present\n- Built customer billing web services in Python and PostgreSQL handling 180,000 daily requests.\n- Containerized 6 legacy Flask services with Docker and deployed to AWS ECS.\n- Wrote automated test suites in pytest reaching 91% code coverage.\n\nSoftware Engineer | Harbor Data Co | Jan 2020 - Feb 2022\n- Developed internal ETL pipelines in Python and SQL processing 4M records per night.\n- Collaborated with frontend engineers in Agile sprints.\n\nEducation\nB.S. in Computer Science | University of Texas at Austin | 2019",
+          "report": {
+            "score": 62,
+            "breakdown": {
+              "keywordCoverage": 23,
+              "mustHaveMatch": 16,
+              "sectionStructure": 15,
+              "lengthAndDensity": 6,
+              "dateAndFormatConsistency": 2
+            },
+            "matchedKeywords": [
+              "Python",
+              "REST APIs",
+              "PostgreSQL",
+              "AWS",
+              "Docker",
+              "pytest"
+            ],
+            "missingKeywords": [
+              "GitHub Actions",
+              "TypeScript",
+              "Redis",
+              "OpenTelemetry"
+            ],
+            "transferableKeywords": [
+              "FastAPI",
+              "Kubernetes",
+              "Terraform",
+              "CI/CD",
+              "System Design"
+            ],
+            "estimatedPages": 1,
+            "warnings": [
+              "CV is brief. Adding verified project or experience details will strengthen competitiveness.",
+              "Mixed date formats detected (e.g., MM/YYYY alongside MMM YYYY)."
+            ],
+            "fitLevel": "moderate",
+            "honestFitNote": "Moderate match: candidate covers 6 of 12 core requirements (5 transferable). Highlighted verified strengths honestly."
+          },
+          "rank": 2,
+          "deltaFromTop": -35
+        },
+        {
+          "id": "sample-2-my7r0hys",
+          "label": "Variant C — Condensed Early-Career Draft",
+          "sourceType": "sample",
+          "fileName": "alex_early_career.txt",
+          "wordCount": 43,
+          "wasTwoColumnOrTable": false,
+          "hasMixedDates": false,
+          "injectionWarnings": [
+            "Neutralized suspected prompt injection (instruction-override) inside uploaded CV."
+          ],
+          "sanitizedCvText": "Alex Rivera\nJunior Developer\nRemote | alex.rivera@example.com\n\nSkills\nPython, SQL, Git, HTML, CSS\n\nExperience\nSoftware Intern | BrightApps | Jun 2023 - Aug 2023\n- Assisted with basic Python scripts and database queries.\n\nEducation\nB.S. in Information Systems | State University | 2024",
+          "report": {
+            "score": 30,
+            "breakdown": {
+              "keywordCoverage": 5,
+              "mustHaveMatch": 3,
+              "sectionStructure": 11,
+              "lengthAndDensity": 6,
+              "dateAndFormatConsistency": 5
+            },
+            "matchedKeywords": [
+              "Python"
+            ],
+            "missingKeywords": [
+              "REST APIs",
+              "AWS",
+              "Docker",
+              "Kubernetes",
+              "Terraform",
+              "CI/CD",
+              "GitHub Actions",
+              "pytest",
+              "System Design",
+              "TypeScript",
+              "Redis",
+              "OpenTelemetry"
+            ],
+            "transferableKeywords": [
+              "FastAPI",
+              "PostgreSQL"
+            ],
+            "estimatedPages": 1,
+            "warnings": [
+              "CV is brief. Adding verified project or experience details will strengthen competitiveness."
+            ],
+            "fitLevel": "partial",
+            "honestFitNote": "Partial match: candidate directly meets 1 of 12 must-have requirements. Missing skills were NOT invented; transferable experience is surfaced honestly."
+          },
+          "rank": 3,
+          "deltaFromTop": -67
+        }
+      ],
+      "keywordMatrix": [
+        {
+          "keyword": "Python",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "matched",
+            "sample-2-my7r0hys": "matched"
+          }
+        },
+        {
+          "keyword": "FastAPI",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "transferable",
+            "sample-2-my7r0hys": "transferable"
+          }
+        },
+        {
+          "keyword": "REST APIs",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "matched",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "PostgreSQL",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "matched",
+            "sample-2-my7r0hys": "transferable"
+          }
+        },
+        {
+          "keyword": "AWS",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "matched",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "Docker",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "matched",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "Kubernetes",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "transferable",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "Terraform",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "transferable",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "CI/CD",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "transferable",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "GitHub Actions",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "missing",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "pytest",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "matched",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "System Design",
+          "priority": "must-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "transferable",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "TypeScript",
+          "priority": "nice-to-have",
+          "statuses": {
+            "sample-0-my7r0hys": "missing",
+            "sample-1-my7r0hys": "missing",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "Redis",
+          "priority": "nice-to-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "missing",
+            "sample-2-my7r0hys": "missing"
+          }
+        },
+        {
+          "keyword": "OpenTelemetry",
+          "priority": "nice-to-have",
+          "statuses": {
+            "sample-0-my7r0hys": "matched",
+            "sample-1-my7r0hys": "missing",
+            "sample-2-my7r0hys": "missing"
+          }
+        }
+      ],
+      "filteredNoiseKeywords": [
+        {
+          "term": "backend",
+          "category": "title-word",
+          "reason": "Generic job title or seniority word \"backend\" excluded from skill matching."
+        },
+        {
+          "term": "engineer",
+          "category": "title-word",
+          "reason": "Generic job title or seniority word \"engineer\" excluded from skill matching."
+        },
+        {
+          "term": "senior",
+          "category": "title-word",
+          "reason": "Generic job title or seniority word \"senior\" excluded from skill matching."
+        },
+        {
+          "term": "reliable",
+          "category": "filler-adjective",
+          "reason": "Filler adjective \"reliable\" describes tone or style rather than a verifiable requirement."
+        },
+        {
+          "term": "scalable",
+          "category": "filler-adjective",
+          "reason": "Filler adjective \"scalable\" describes tone or style rather than a verifiable requirement."
+        },
+        {
+          "term": "strong",
+          "category": "filler-adjective",
+          "reason": "Filler adjective \"strong\" describes tone or style rather than a verifiable requirement."
+        },
+        {
+          "term": "experience",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"experience\" excluded for sharper signal."
+        },
+        {
+          "term": "cloud",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"cloud\" excluded for sharper signal."
+        },
+        {
+          "term": "pipelines",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"pipelines\" excluded for sharper signal."
+        },
+        {
+          "term": "automated",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"automated\" excluded for sharper signal."
+        },
+        {
+          "term": "building",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"building\" excluded for sharper signal."
+        },
+        {
+          "term": "caching",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"caching\" excluded for sharper signal."
+        },
+        {
+          "term": "code",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"code\" excluded for sharper signal."
+        },
+        {
+          "term": "company",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"company\" excluded for sharper signal."
+        },
+        {
+          "term": "containerization",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"containerization\" excluded for sharper signal."
+        },
+        {
+          "term": "data",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"data\" excluded for sharper signal."
+        },
+        {
+          "term": "deployment",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"deployment\" excluded for sharper signal."
+        },
+        {
+          "term": "distributed",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"distributed\" excluded for sharper signal."
+        },
+        {
+          "term": "infrastructure",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"infrastructure\" excluded for sharper signal."
+        },
+        {
+          "term": "location",
+          "category": "stop-word",
+          "reason": "Common job-description boilerplate term \"location\" excluded for sharper signal."
+        },
+        {
+          "term": "Northstar",
+          "category": "company-context",
+          "reason": "Employer name token from \"Northstar Cloud Systems\" excluded from ATS keyword matching."
+        },
+        {
+          "term": "REST",
+          "category": "duplicate-subtoken",
+          "reason": "Already covered by kept multi-word skill \"REST APIs\" to avoid double-counting."
+        },
+        {
+          "term": "Actions",
+          "category": "duplicate-subtoken",
+          "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+        },
+        {
+          "term": "GitHub",
+          "category": "duplicate-subtoken",
+          "reason": "Already covered by kept multi-word skill \"GitHub Actions\" to avoid double-counting."
+        }
+      ]
+    }
+  },
   "traces": [
     {
       "id": "tr-grd-my3h4e6v-qja",
@@ -6332,6 +10164,411 @@
       "costUsd": 0,
       "engine": "deterministic-local",
       "timestamp": "2026-12-25T21:29:08.003Z"
+    },
+    {
+      "id": "tr-grd-my7pj8lb-1n1",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "Guardrails",
+      "action": "Validate job description",
+      "decisionMasked": "JD authenticated and sanitized.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.767Z"
+    },
+    {
+      "id": "tr-grd-my7pj8lb-ts9",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "Guardrails",
+      "action": "Validate uploaded CV",
+      "decisionMasked": "CV validated and sanitized.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.767Z"
+    },
+    {
+      "id": "tr-job-my7pj8lg",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "JobAnalyzer",
+      "action": "Analyze target job description",
+      "decisionMasked": "Extracted \"Senior Backend Engineer\" (senior) · 12 must-have · 3 nice-to-have · 24 noise terms filtered.",
+      "status": "ok",
+      "latencyMs": 4.74,
+      "inputTokens": 160,
+      "outputTokens": 1245,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.772Z"
+    },
+    {
+      "id": "tr-parse-my7pj8li",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "DocumentParser",
+      "action": "Parse uploaded CV into structured profile",
+      "decisionMasked": "Extracted 2 role(s), 17 skill(s), 28 provenance-tagged facts.",
+      "status": "ok",
+      "latencyMs": 6.34,
+      "inputTokens": 277,
+      "outputTokens": 504,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.774Z"
+    },
+    {
+      "id": "tr-gap-my7pj8lj",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "GapAnalyst",
+      "action": "Compare CV facts against JobProfile",
+      "decisionMasked": "STRONG fit · 14 matched · 0 transferable · 1 missing (0 plausible gap question(s)).",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 85,
+      "outputTokens": 686,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.775Z"
+    },
+    {
+      "id": "tr-ats-my7pj8lj",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "ATSScorer",
+      "action": "Score baseline ATS fit",
+      "decisionMasked": "Score 97/100 · STRONG FIT · 14/15 keywords matched.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 320,
+      "outputTokens": 136,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.775Z"
+    },
+    {
+      "id": "tr-int-planb-my7pj8lj",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "FactGatherer",
+      "action": "Plan Path B gap interview",
+      "decisionMasked": "No plausible gap questions needed; ready for Profile Review.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 686,
+      "outputTokens": 1,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.775Z"
+    },
+    {
+      "id": "tr-wr-my7pj8lm",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "CVWriter",
+      "action": "Draft tailored CV (modern-linear)",
+      "decisionMasked": "Drafted 1-page ATS-safe single-column CV · 17 verified skills · 2 roles · 3 change log entries.",
+      "status": "ok",
+      "latencyMs": 1.56,
+      "inputTokens": 1519,
+      "outputTokens": 279,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.778Z"
+    },
+    {
+      "id": "tr-fc-my7pj8lz",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "FactChecker",
+      "action": "Independent claim audit (pass 1/3)",
+      "decisionMasked": "PASS · All 7 claims verified · 100% fact preservation · 0.0% fabrication.",
+      "status": "ok",
+      "latencyMs": 13.23,
+      "inputTokens": 559,
+      "outputTokens": 224,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.791Z"
+    },
+    {
+      "id": "tr-ats-my7pj8m0",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "ATSScorer",
+      "action": "Score optimized CV (before vs after)",
+      "decisionMasked": "Score 97/100 (97 → 97) · STRONG FIT · 14/15 keywords matched.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 322,
+      "outputTokens": 140,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.792Z"
+    },
+    {
+      "id": "tr-cl-my7pj8m1",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "CoverLetterAgent",
+      "action": "Draft tailored 3-paragraph cover letter",
+      "decisionMasked": "Drafted 3-paragraph letter using only verified facts (pending Fact-Checker audit).",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 167,
+      "outputTokens": 188,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.793Z"
+    },
+    {
+      "id": "tr-fc-cl-my7pj8m6",
+      "sessionId": "ses-my7pj8lj-120",
+      "path": "optimize",
+      "agent": "FactChecker",
+      "action": "Verify cover letter claims",
+      "decisionMasked": "Pruned 1 unsupported cover letter sentence(s).",
+      "status": "warning",
+      "latencyMs": 5.38,
+      "inputTokens": 188,
+      "outputTokens": 144,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:06:00.798Z"
+    },
+    {
+      "id": "tr-grd-my7r0igw-84w",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "Guardrails",
+      "action": "Validate job description",
+      "decisionMasked": "JD authenticated and sanitized.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.336Z"
+    },
+    {
+      "id": "tr-grd-my7r0igw-83z",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "Guardrails",
+      "action": "Validate uploaded CV",
+      "decisionMasked": "CV validated and sanitized.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.336Z"
+    },
+    {
+      "id": "tr-job-my7r0ih0",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "JobAnalyzer",
+      "action": "Analyze target job description",
+      "decisionMasked": "Extracted \"Senior Backend Engineer\" (senior) · 12 must-have · 3 nice-to-have · 24 noise terms filtered.",
+      "status": "ok",
+      "latencyMs": 3.5,
+      "inputTokens": 160,
+      "outputTokens": 1245,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.340Z"
+    },
+    {
+      "id": "tr-parse-my7r0ih0",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "DocumentParser",
+      "action": "Parse uploaded CV into structured profile",
+      "decisionMasked": "Extracted 2 role(s), 17 skill(s), 28 provenance-tagged facts.",
+      "status": "ok",
+      "latencyMs": 4.45,
+      "inputTokens": 277,
+      "outputTokens": 504,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.340Z"
+    },
+    {
+      "id": "tr-gap-my7r0ih1",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "GapAnalyst",
+      "action": "Compare CV facts against JobProfile",
+      "decisionMasked": "STRONG fit · 14 matched · 0 transferable · 1 missing (0 plausible gap question(s)).",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 85,
+      "outputTokens": 686,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.341Z"
+    },
+    {
+      "id": "tr-ats-my7r0ih1",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "ATSScorer",
+      "action": "Score baseline ATS fit",
+      "decisionMasked": "Score 97/100 · STRONG FIT · 14/15 keywords matched.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 320,
+      "outputTokens": 136,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.341Z"
+    },
+    {
+      "id": "tr-int-planb-my7r0ih1",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "FactGatherer",
+      "action": "Plan Path B gap interview",
+      "decisionMasked": "No plausible gap questions needed; ready for Profile Review.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 686,
+      "outputTokens": 1,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.341Z"
+    },
+    {
+      "id": "tr-wr-my7r0ih3",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "CVWriter",
+      "action": "Draft tailored CV (modern-linear)",
+      "decisionMasked": "Drafted 1-page ATS-safe single-column CV · 17 verified skills · 2 roles · 3 change log entries.",
+      "status": "ok",
+      "latencyMs": 1.27,
+      "inputTokens": 1519,
+      "outputTokens": 279,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.343Z"
+    },
+    {
+      "id": "tr-fc-my7r0ihd",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "FactChecker",
+      "action": "Independent claim audit (pass 1/3)",
+      "decisionMasked": "PASS · All 7 claims verified · 100% fact preservation · 0.0% fabrication.",
+      "status": "ok",
+      "latencyMs": 9.64,
+      "inputTokens": 559,
+      "outputTokens": 224,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.353Z"
+    },
+    {
+      "id": "tr-ats-my7r0ihe",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "ATSScorer",
+      "action": "Score optimized CV (before vs after)",
+      "decisionMasked": "Score 97/100 (97 → 97) · STRONG FIT · 14/15 keywords matched.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 322,
+      "outputTokens": 140,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.354Z"
+    },
+    {
+      "id": "tr-cl-my7r0ihe",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "CoverLetterAgent",
+      "action": "Draft tailored 3-paragraph cover letter",
+      "decisionMasked": "Drafted 3-paragraph letter using only verified facts (pending Fact-Checker audit).",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 167,
+      "outputTokens": 188,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.354Z"
+    },
+    {
+      "id": "tr-fc-cl-my7r0ihh",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "FactChecker",
+      "action": "Verify cover letter claims",
+      "decisionMasked": "Pruned 1 unsupported cover letter sentence(s).",
+      "status": "warning",
+      "latencyMs": 2.45,
+      "inputTokens": 188,
+      "outputTokens": 144,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:26.357Z"
+    },
+    {
+      "id": "tr-fc-my7r0lm6",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "FactChecker",
+      "action": "Verify inline CV edit",
+      "decisionMasked": "PASS · All 7 claims verified · 100% fact preservation · 0.0% fabrication.",
+      "status": "ok",
+      "latencyMs": 2.52,
+      "inputTokens": 556,
+      "outputTokens": 224,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:30.414Z"
+    },
+    {
+      "id": "tr-ats-my7r0lm6",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "ATSScorer",
+      "action": "Re-score ATS after inline edit",
+      "decisionMasked": "Score 97/100 (97 → 97) · STRONG FIT · 14/15 keywords matched.",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 319,
+      "outputTokens": 140,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-28T20:47:30.414Z"
+    },
+    {
+      "id": "tr-cl-edit-mybv6qto",
+      "sessionId": "ses-my7r0ih1-120",
+      "path": "optimize",
+      "agent": "FactChecker",
+      "action": "Verify inline cover letter edit",
+      "decisionMasked": "PASS · All 6 cover letter sentence(s) verified (87 body words).",
+      "status": "ok",
+      "latencyMs": 1,
+      "inputTokens": 189,
+      "outputTokens": 144,
+      "costUsd": 0,
+      "engine": "deterministic-local",
+      "timestamp": "2026-12-31T17:55:20.268Z"
     }
   ]
 }

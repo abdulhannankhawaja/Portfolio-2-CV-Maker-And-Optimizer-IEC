@@ -343,15 +343,15 @@ export function BatchAtsView({
   return (
     <div className="mx-auto max-w-6xl space-y-6">
       {/* Page Heading */}
-      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-slate-200 pb-5">
+      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-slate-200 pb-5 dark:border-slate-800">
         <div>
-          <p className="text-xs font-medium text-indigo-700">
+          <p className="text-xs font-medium text-indigo-700 dark:text-indigo-400">
             Offline-First · Deterministic 5-Dimension Scoring · Max {APP_CONFIG.maxBatchVariants} Variants
           </p>
-          <h1 className="mt-1 text-2xl font-semibold tracking-tight text-slate-900">
+          <h1 className="mt-1 text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
             Batch ATS scanner
           </h1>
-          <p className="mt-1 max-w-2xl text-sm text-slate-600">
+          <p className="mt-1 max-w-2xl text-sm text-slate-600 dark:text-slate-400">
             Compare multiple tailored CV variants against one job posting side by side. Combine saved sessions, pasted drafts, and PDF/DOCX uploads without external API calls.
           </p>
         </div>
@@ -362,22 +362,24 @@ export function BatchAtsView({
             loadSampleBatch();
             setTab('setup');
           }}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-medium text-slate-800 hover:bg-slate-50 whitespace-nowrap"
+          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-medium text-slate-800 hover:bg-slate-50 whitespace-nowrap dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
         >
-          <Sparkles className="h-3.5 w-3.5 text-indigo-700" />
+          <Sparkles className="h-3.5 w-3.5 text-indigo-700 dark:text-indigo-400" />
           Load sample batch (3 CVs)
         </button>
       </div>
 
       {/* Sub-navigation Tabs */}
-      <div className="flex flex-wrap items-center gap-1 border-b border-slate-200 pb-3" role="tablist" aria-label="Batch scanner views">
+      <div className="flex flex-wrap items-center gap-1 border-b border-slate-200 pb-3 dark:border-slate-800" role="tablist" aria-label="Batch scanner views">
         <button
           type="button"
           role="tab"
           aria-selected={tab === 'setup'}
           onClick={() => setTab('setup')}
           className={`rounded-lg px-3.5 py-1.5 text-sm font-medium transition-colors whitespace-nowrap ${
-            tab === 'setup' ? 'bg-indigo-50 text-indigo-800' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+            tab === 'setup'
+              ? 'bg-indigo-50 text-indigo-800 dark:bg-indigo-950/70 dark:text-indigo-300'
+              : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-slate-100'
           }`}
         >
           1. Configure Batch ({variants.length})
@@ -389,7 +391,9 @@ export function BatchAtsView({
           aria-selected={tab === 'results'}
           onClick={() => setTab('results')}
           className={`rounded-lg px-3.5 py-1.5 text-sm font-medium transition-colors whitespace-nowrap disabled:cursor-not-allowed disabled:opacity-40 ${
-            tab === 'results' ? 'bg-indigo-50 text-indigo-800' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+            tab === 'results'
+              ? 'bg-indigo-50 text-indigo-800 dark:bg-indigo-950/70 dark:text-indigo-300'
+              : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-slate-100'
           }`}
         >
           2. Results &amp; Matrix
@@ -400,7 +404,9 @@ export function BatchAtsView({
           aria-selected={tab === 'history'}
           onClick={() => setTab('history')}
           className={`rounded-lg px-3.5 py-1.5 text-sm font-medium transition-colors whitespace-nowrap ${
-            tab === 'history' ? 'bg-indigo-50 text-indigo-800' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+            tab === 'history'
+              ? 'bg-indigo-50 text-indigo-800 dark:bg-indigo-950/70 dark:text-indigo-300'
+              : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-slate-100'
           }`}
         >
           3. Scan History ({history.length})
@@ -412,15 +418,15 @@ export function BatchAtsView({
         <div className="space-y-6">
           <div className="grid gap-6 lg:grid-cols-2">
             {/* Left Column: Target Job Description */}
-            <div className="space-y-4 rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+            <div className="space-y-4 rounded-xl border border-slate-200 bg-white p-4 sm:p-5 dark:border-slate-800 dark:bg-slate-900">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="text-sm font-semibold text-slate-900">Target job description</h2>
+                <h2 className="text-sm font-semibold text-slate-900 dark:text-slate-100">Target job description</h2>
                 <div className="flex flex-wrap items-center gap-2">
                   {activeSession && (
                     <button
                       type="button"
                       onClick={handleReuseActiveJd}
-                      className="rounded-md border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-medium text-indigo-800 hover:bg-indigo-100 whitespace-nowrap"
+                      className="rounded-md border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-medium text-indigo-800 hover:bg-indigo-100 whitespace-nowrap dark:border-indigo-800/70 dark:bg-indigo-950/60 dark:text-indigo-300 dark:hover:bg-indigo-950"
                     >
                       Reuse active JD
                     </button>
@@ -429,7 +435,7 @@ export function BatchAtsView({
                     type="button"
                     onClick={() => jdFileRef.current?.click()}
                     disabled={parsingJd}
-                    className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50 whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50 whitespace-nowrap dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
                   >
                     {parsingJd ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <FileUp className="h-3.5 w-3.5" />}
                     Upload JD
@@ -445,7 +451,7 @@ export function BatchAtsView({
               </div>
 
               <div>
-                <label htmlFor="batch-title" className="block text-xs font-medium text-slate-600">
+                <label htmlFor="batch-title" className="block text-xs font-medium text-slate-600 dark:text-slate-300">
                   Batch label (optional)
                 </label>
                 <input
@@ -454,7 +460,7 @@ export function BatchAtsView({
                   value={scanTitle}
                   onChange={(e) => setScanTitle(e.target.value)}
                   placeholder="e.g., Senior Backend Engineer — Q1 Tailored Drafts"
-                  className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
+                  className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-500"
                 />
               </div>
 
@@ -464,26 +470,26 @@ export function BatchAtsView({
                 value={jdText}
                 onChange={(e) => setJdText(e.target.value)}
                 placeholder="Paste the job posting you want to test all CV variants against..."
-                className="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none"
+                className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-500"
               />
 
               <div className="flex gap-2">
                 <div className="relative flex-1">
-                  <Globe className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
+                  <Globe className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400 dark:text-slate-500" />
                   <input
                     type="url"
                     aria-label="Job posting URL"
                     value={jdUrl}
                     onChange={(e) => setJdUrl(e.target.value)}
                     placeholder="Optional: import from public job URL (https://...)"
-                    className="w-full rounded-lg border border-slate-200 py-2 pl-9 pr-3 text-xs text-slate-900 focus:border-indigo-600 focus:outline-none"
+                    className="w-full rounded-lg border border-slate-200 bg-white py-2 pl-9 pr-3 text-xs text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-500"
                   />
                 </div>
                 <button
                   type="button"
                   onClick={handleFetchJdUrl}
                   disabled={fetchingUrl || !jdUrl.trim()}
-                  className="rounded-lg border border-slate-200 px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50 whitespace-nowrap"
+                  className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50 whitespace-nowrap dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
                 >
                   {fetchingUrl ? 'Fetching...' : 'Fetch URL'}
                 </button>
@@ -491,12 +497,12 @@ export function BatchAtsView({
             </div>
 
             {/* Right Column: Add CV Variants */}
-            <div className="space-y-4 rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+            <div className="space-y-4 rounded-xl border border-slate-200 bg-white p-4 sm:p-5 dark:border-slate-800 dark:bg-slate-900">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="text-sm font-semibold text-slate-900">
+                <h2 className="text-sm font-semibold text-slate-900 dark:text-slate-100">
                   Add CV variants ({variants.length} / {APP_CONFIG.maxBatchVariants})
                 </h2>
-                <div className="inline-flex rounded-lg bg-slate-100 p-1" role="group" aria-label="Variant source">
+                <div className="inline-flex rounded-lg bg-slate-100 p-1 dark:bg-slate-800" role="group" aria-label="Variant source">
                   {(
                     [
                       { id: 'sessions', label: 'Saved' },
@@ -510,8 +516,8 @@ export function BatchAtsView({
                       onClick={() => setAddMode(m.id)}
                       className={`rounded-md px-3 py-1 text-xs font-medium transition-colors whitespace-nowrap ${
                         addMode === m.id
-                          ? 'bg-white text-slate-900 shadow-sm'
-                          : 'text-slate-600 hover:text-slate-900'
+                          ? 'bg-white text-slate-900 shadow-sm dark:bg-slate-700 dark:text-slate-100'
+                          : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100'
                       }`}
                     >
                       {m.label}
@@ -524,39 +530,39 @@ export function BatchAtsView({
                 <div className="space-y-2">
                   {loadingSessions ? (
                     <div className="space-y-2 py-4">
-                      <div className="h-10 animate-pulse rounded-lg bg-slate-100" />
-                      <div className="h-10 animate-pulse rounded-lg bg-slate-100" />
+                      <div className="h-10 animate-pulse rounded-lg bg-slate-100 dark:bg-slate-800" />
+                      <div className="h-10 animate-pulse rounded-lg bg-slate-100 dark:bg-slate-800" />
                     </div>
                   ) : savedSessions.length === 0 ? (
-                    <div className="rounded-lg border border-dashed border-slate-200 p-5 text-center text-xs text-slate-500">
+                    <div className="rounded-lg border border-dashed border-slate-200 p-5 text-center text-xs text-slate-500 dark:border-slate-700 dark:text-slate-400">
                       No saved sessions yet for this workspace. Paste text, upload files, or click &ldquo;Load sample batch&rdquo; above.
                     </div>
                   ) : (
-                    <div className="max-h-60 divide-y divide-slate-100 overflow-y-auto rounded-lg border border-slate-200">
+                    <div className="max-h-60 divide-y divide-slate-100 overflow-y-auto rounded-lg border border-slate-200 dark:divide-slate-800 dark:border-slate-700">
                       {savedSessions.map((s) => {
                         const checked = variants.some((v) => v.sessionId === s.id);
                         return (
                           <label
                             key={s.id}
-                            className="flex cursor-pointer items-center justify-between gap-3 px-3.5 py-2.5 text-sm hover:bg-slate-50"
+                            className="flex cursor-pointer items-center justify-between gap-3 px-3.5 py-2.5 text-sm hover:bg-slate-50 dark:hover:bg-slate-800/60"
                           >
                             <div className="flex min-w-0 items-center gap-2.5">
                               <input
                                 type="checkbox"
                                 checked={checked}
                                 onChange={() => toggleSavedSession(s)}
-                                className="h-4 w-4 rounded border-slate-300 text-indigo-700 focus:ring-indigo-600"
+                                className="h-4 w-4 rounded border-slate-300 text-indigo-700 accent-indigo-600 focus:ring-indigo-600 dark:border-slate-600 dark:bg-slate-950"
                               />
                               <div className="min-w-0">
-                                <div className="truncate font-medium text-slate-900">
+                                <div className="truncate font-medium text-slate-900 dark:text-slate-100">
                                   {s.candidateName || 'Candidate'} — {s.roleTitle}
                                 </div>
-                                <div className="text-xs text-slate-500">
+                                <div className="text-xs text-slate-500 dark:text-slate-400">
                                   {s.path === 'optimize' ? 'Path B' : 'Path A'} · {s.status}
                                 </div>
                               </div>
                             </div>
-                            <span className="font-mono text-xs tabular-nums text-slate-600 whitespace-nowrap">
+                            <span className="font-mono text-xs tabular-nums text-slate-600 whitespace-nowrap dark:text-slate-300">
                               {typeof s.atsAfter === 'number'
                                 ? `${s.atsAfter}/100`
                                 : typeof s.atsBefore === 'number'
@@ -579,7 +585,7 @@ export function BatchAtsView({
                     value={pasteLabel}
                     onChange={(e) => setPasteLabel(e.target.value)}
                     placeholder="Variant name (e.g., Backend Focus v2)"
-                    className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:border-indigo-600 focus:outline-none"
+                    className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-500"
                   />
                   <textarea
                     aria-label="Variant CV text"
@@ -587,13 +593,13 @@ export function BatchAtsView({
                     value={pasteText}
                     onChange={(e) => setPasteText(e.target.value)}
                     placeholder="Paste plain-text CV content for this variant..."
-                    className="w-full rounded-lg border border-slate-300 px-3 py-2 font-mono text-xs leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none"
+                    className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 font-mono text-xs leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-500"
                   />
                   <button
                     type="button"
                     onClick={handleAddPastedVariant}
                     disabled={!pasteText.trim() || variants.length >= APP_CONFIG.maxBatchVariants}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-medium text-slate-800 hover:bg-slate-50 disabled:opacity-50"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-medium text-slate-800 hover:bg-slate-50 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
                   >
                     <Plus className="h-3.5 w-3.5" />
                     Add variant to queue
@@ -602,19 +608,19 @@ export function BatchAtsView({
               )}
 
               {addMode === 'upload' && (
-                <div className="space-y-3 rounded-lg border border-dashed border-slate-300 bg-slate-50/70 p-6 text-center">
-                  <FileUp className="mx-auto h-6 w-6 text-slate-400" />
-                  <p className="text-sm font-medium text-slate-800">
+                <div className="space-y-3 rounded-lg border border-dashed border-slate-300 bg-slate-50/70 p-6 text-center dark:border-slate-700 dark:bg-slate-800/40">
+                  <FileUp className="mx-auto h-6 w-6 text-slate-400 dark:text-slate-500" />
+                  <p className="text-sm font-medium text-slate-800 dark:text-slate-200">
                     Upload multiple PDF, DOCX, TXT, or MD CVs
                   </p>
-                  <p className="text-xs text-slate-500">
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
                     Max 5 MB per file · Up to {APP_CONFIG.maxBatchVariants} variants total · Parsed locally on server
                   </p>
                   <button
                     type="button"
                     onClick={() => variantFilesRef.current?.click()}
                     disabled={uploadingVariants || variants.length >= APP_CONFIG.maxBatchVariants}
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-white px-4 py-2 text-xs font-medium text-slate-800 border border-slate-300 hover:bg-slate-100 disabled:opacity-50"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-medium text-slate-800 hover:bg-slate-100 disabled:opacity-50 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
                   >
                     {uploadingVariants ? (
                       <>
@@ -637,14 +643,14 @@ export function BatchAtsView({
               )}
 
               {/* Queued Variants List */}
-              <div className="border-t border-slate-200 pt-4">
+              <div className="border-t border-slate-200 pt-4 dark:border-slate-800">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-xs font-semibold text-slate-700">Queued for scan</span>
+                  <span className="text-xs font-semibold text-slate-700 dark:text-slate-300">Queued for scan</span>
                   {variants.length > 0 && (
                     <button
                       type="button"
                       onClick={() => setVariants([])}
-                      className="text-xs font-medium text-slate-500 hover:text-red-700"
+                      className="text-xs font-medium text-slate-500 hover:text-red-700 dark:text-slate-400 dark:hover:text-red-400"
                     >
                       Clear all
                     </button>
@@ -652,14 +658,14 @@ export function BatchAtsView({
                 </div>
 
                 {variants.length === 0 ? (
-                  <p className="mt-2 text-xs text-slate-500">
+                  <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
                     Add at least {APP_CONFIG.minBatchVariants} variants from Saved, Paste, or Upload to enable scanning.
                   </p>
                 ) : (
-                  <div className="mt-2 divide-y divide-slate-100 rounded-lg border border-slate-200">
+                  <div className="mt-2 divide-y divide-slate-100 rounded-lg border border-slate-200 dark:divide-slate-800 dark:border-slate-700">
                     {variants.map((v, idx) => (
                       <div key={v.id} className="flex items-center gap-2.5 px-3 py-2">
-                        <span className="font-mono text-xs tabular-nums text-slate-400">
+                        <span className="font-mono text-xs tabular-nums text-slate-400 dark:text-slate-500">
                           {idx + 1}.
                         </span>
                         <input
@@ -667,16 +673,16 @@ export function BatchAtsView({
                           aria-label={`Label for variant ${idx + 1}`}
                           value={v.label}
                           onChange={(e) => handleRenameVariant(v.id, e.target.value)}
-                          className="min-w-0 flex-1 rounded border border-transparent px-1.5 py-0.5 text-xs font-medium text-slate-900 hover:border-slate-200 focus:border-indigo-500 focus:outline-none"
+                          className="min-w-0 flex-1 rounded border border-transparent bg-transparent px-1.5 py-0.5 text-xs font-medium text-slate-900 hover:border-slate-200 focus:border-indigo-500 focus:outline-none dark:text-slate-100 dark:hover:border-slate-700 dark:focus:border-indigo-400"
                         />
-                        <span className="hidden text-[11px] text-slate-500 sm:inline whitespace-nowrap">
+                        <span className="hidden text-[11px] text-slate-500 sm:inline whitespace-nowrap dark:text-slate-400">
                           {SOURCE_LABELS[v.sourceType]}
                         </span>
                         <button
                           type="button"
                           aria-label={`Remove ${v.label}`}
                           onClick={() => handleRemoveVariant(v.id)}
-                          className="rounded p-1 text-slate-400 hover:bg-red-50 hover:text-red-700"
+                          className="rounded p-1 text-slate-400 hover:bg-red-50 hover:text-red-700 dark:text-slate-500 dark:hover:bg-red-950/60 dark:hover:text-red-400"
                         >
                           <Trash2 className="h-3.5 w-3.5" />
                         </button>
@@ -689,21 +695,21 @@ export function BatchAtsView({
           </div>
 
           {error && (
-            <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-2.5 text-sm text-red-700" role="alert">
+            <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-2.5 text-sm text-red-700 dark:border-red-900/70 dark:bg-red-950/50 dark:text-red-300" role="alert">
               {error}
             </div>
           )}
 
           {/* Action Footer */}
-          <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white px-5 py-4">
-            <p className="text-xs text-slate-600">
+          <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white px-5 py-4 dark:border-slate-800 dark:bg-slate-900">
+            <p className="text-xs text-slate-600 dark:text-slate-400">
               Runs offline in milliseconds using identical 5-dimension ATS scoring · Neutralizes prompt injections automatically.
             </p>
             <button
               type="button"
               onClick={handleRunScan}
               disabled={runningScan}
-              className="inline-flex items-center gap-2 rounded-lg bg-indigo-700 px-5 py-2.5 text-sm font-medium text-white hover:bg-indigo-800 disabled:opacity-60 whitespace-nowrap"
+              className="inline-flex items-center gap-2 rounded-lg bg-indigo-700 px-5 py-2.5 text-sm font-medium text-white hover:bg-indigo-800 disabled:opacity-60 whitespace-nowrap dark:bg-indigo-600 dark:hover:bg-indigo-500"
             >
               {runningScan ? (
                 <>
@@ -734,22 +740,22 @@ export function BatchAtsView({
 
       {/* TAB 3: HISTORY */}
       {tab === 'history' && (
-        <div className="rounded-xl border border-slate-200 bg-white">
-          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 px-5 py-3.5">
-            <h2 className="text-sm font-semibold text-slate-900">Saved batch scan history</h2>
-            <span className="text-xs text-slate-500">Private to your current workspace</span>
+        <div className="rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 px-5 py-3.5 dark:border-slate-800">
+            <h2 className="text-sm font-semibold text-slate-900 dark:text-slate-100">Saved batch scan history</h2>
+            <span className="text-xs text-slate-500 dark:text-slate-400">Private to your current workspace</span>
           </div>
 
           {loadingHistory ? (
             <div className="space-y-2 p-5">
-              <div className="h-12 animate-pulse rounded-lg bg-slate-100" />
-              <div className="h-12 animate-pulse rounded-lg bg-slate-100" />
+              <div className="h-12 animate-pulse rounded-lg bg-slate-100 dark:bg-slate-800" />
+              <div className="h-12 animate-pulse rounded-lg bg-slate-100 dark:bg-slate-800" />
             </div>
           ) : history.length === 0 ? (
             <div className="p-10 text-center">
-              <FolderClock className="mx-auto h-8 w-8 text-slate-300" />
-              <h3 className="mt-3 text-sm font-semibold text-slate-900">No saved batch scans yet</h3>
-              <p className="mt-1 text-xs text-slate-500">
+              <FolderClock className="mx-auto h-8 w-8 text-slate-300 dark:text-slate-600" />
+              <h3 className="mt-3 text-sm font-semibold text-slate-900 dark:text-slate-100">No saved batch scans yet</h3>
+              <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
                 Run a batch comparison of 2 or more CV variants to save results here for later review.
               </p>
               <button
@@ -758,7 +764,7 @@ export function BatchAtsView({
                   loadSampleBatch();
                   setTab('setup');
                 }}
-                className="mt-4 rounded-lg bg-indigo-700 px-4 py-2 text-xs font-medium text-white hover:bg-indigo-800"
+                className="mt-4 rounded-lg bg-indigo-700 px-4 py-2 text-xs font-medium text-white hover:bg-indigo-800 dark:bg-indigo-600 dark:hover:bg-indigo-500"
               >
                 Load sample batch
               </button>
@@ -766,7 +772,7 @@ export function BatchAtsView({
           ) : (
             <div className="overflow-x-auto">
               <table className="w-full text-left text-sm">
-                <thead className="border-b border-slate-200 bg-slate-50 text-xs font-medium text-slate-600">
+                <thead className="border-b border-slate-200 bg-slate-50 text-xs font-medium text-slate-600 dark:border-slate-800 dark:bg-slate-800/70 dark:text-slate-300">
                   <tr>
                     <th className="px-4 py-2.5">Batch scan</th>
                     <th className="px-4 py-2.5">Winner</th>
@@ -777,26 +783,26 @@ export function BatchAtsView({
                     <th className="px-4 py-2.5 text-right whitespace-nowrap">Actions</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-slate-100">
+                <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
                   {history.map((item) => (
-                    <tr key={item.id} className="hover:bg-slate-50/70">
+                    <tr key={item.id} className="hover:bg-slate-50/70 dark:hover:bg-slate-800/50">
                       <td className="px-4 py-3">
-                        <div className="font-medium text-slate-900">{item.title}</div>
-                        <div className="text-xs text-slate-500">
+                        <div className="font-medium text-slate-900 dark:text-slate-100">{item.title}</div>
+                        <div className="text-xs text-slate-500 dark:text-slate-400">
                           {new Date(item.createdAt).toLocaleString()}
                         </div>
                       </td>
-                      <td className="px-4 py-3 text-xs text-slate-700">{item.topVariantLabel}</td>
-                      <td className="px-4 py-3 text-right font-mono text-xs tabular-nums text-slate-700">
+                      <td className="px-4 py-3 text-xs text-slate-700 dark:text-slate-300">{item.topVariantLabel}</td>
+                      <td className="px-4 py-3 text-right font-mono text-xs tabular-nums text-slate-700 dark:text-slate-300">
                         {item.variantCount}
                       </td>
-                      <td className="px-4 py-3 text-right font-mono text-sm font-semibold tabular-nums text-indigo-700">
+                      <td className="px-4 py-3 text-right font-mono text-sm font-semibold tabular-nums text-indigo-700 dark:text-indigo-400">
                         {item.topScore}
                       </td>
-                      <td className="px-4 py-3 text-right font-mono text-xs tabular-nums text-slate-600">
+                      <td className="px-4 py-3 text-right font-mono text-xs tabular-nums text-slate-600 dark:text-slate-300">
                         {item.scoreSpread} pts
                       </td>
-                      <td className="px-4 py-3 text-right font-mono text-xs tabular-nums text-slate-500 whitespace-nowrap">
+                      <td className="px-4 py-3 text-right font-mono text-xs tabular-nums text-slate-500 whitespace-nowrap dark:text-slate-400">
                         {item.totalLatencyMs} ms
                       </td>
                       <td className="px-4 py-3 text-right whitespace-nowrap">
@@ -805,7 +811,7 @@ export function BatchAtsView({
                             type="button"
                             disabled={openingId === item.id}
                             onClick={() => handleOpenHistoryScan(item.id)}
-                            className="rounded-md border border-slate-300 bg-white px-2.5 py-1 text-xs font-medium text-slate-800 hover:bg-slate-50 disabled:opacity-50"
+                            className="rounded-md border border-slate-300 bg-white px-2.5 py-1 text-xs font-medium text-slate-800 hover:bg-slate-50 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
                           >
                             {openingId === item.id ? 'Opening...' : 'Open'}
                           </button>
@@ -813,7 +819,7 @@ export function BatchAtsView({
                             type="button"
                             aria-label={`Delete ${item.title}`}
                             onClick={() => handleDeleteScan(item.id)}
-                            className="rounded-md p-1 text-slate-400 hover:bg-red-50 hover:text-red-700"
+                            className="rounded-md p-1 text-slate-400 hover:bg-red-50 hover:text-red-700 dark:text-slate-500 dark:hover:bg-red-950/60 dark:hover:text-red-400"
                           >
                             <Trash2 className="h-3.5 w-3.5" />
                           </button>
